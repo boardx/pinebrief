@@ -1,0 +1,539 @@
+[
+  {
+    "id": "alliance-of-angels",
+    "name": "Alliance of Angels",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [
+      "general",
+      "software",
+      "ai",
+      "health",
+      "food"
+    ],
+    "focus": "Seed investors consider multiple sectors, with a preference for companies connected to the Pacific Northwest.",
+    "constraint": "Requires US or Canadian incorporation as a for-profit C corporation or equivalent. Review the sector exclusions and application data-sharing terms.",
+    "check": null,
+    "source": "https://www.allianceofangels.com/investment-criteria-and-process",
+    "route": "https://www.allianceofangels.com/investment-criteria-and-process",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "关注多个行业的种子期企业，偏好与美国及加拿大太平洋西北地区联系紧密的团队。",
+    "constraintZh": "须在美国或加拿大注册为营利性 C 型公司或同等主体。提交前请查看行业限制和申请材料共享条款。"
+  },
+  {
+    "id": "golden-seeds",
+    "name": "Golden Seeds",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "US"
+    ],
+    "stages": [],
+    "sectors": [
+      "health",
+      "consumer"
+    ],
+    "focus": "This angel network looks for women-led US technology, healthcare and consumer companies with evidence of commercial demand.",
+    "constraint": "A woman must hold an operating C-suite role. US domicile is required. The application fee is $50 and nonrefundable.",
+    "check": null,
+    "source": "https://www.goldenseeds.com/funding-criteria-eligibility",
+    "route": "https://www.goldenseeds.com/how-to-apply",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Jo Ann Corkran",
+        "role": "Co-CEO and Managing Partner",
+        "url": "https://www.goldenseeds.com/leadership"
+      },
+      {
+        "name": "Loretta McCarthy",
+        "role": "Co-CEO and Managing Partner",
+        "url": "https://www.goldenseeds.com/leadership"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "关注女性领导的美国科技、医疗和消费企业，重视真实的商业需求。",
+    "constraintZh": "公司须注册在美国，且至少一名女性高管负责实际经营。50 美元申请费不予退还。"
+  },
+  {
+    "id": "lighter-capital",
+    "name": "Lighter Capital",
+    "type": "debt",
+    "markets": [],
+    "countries": [
+      "US",
+      "CA",
+      "AU"
+    ],
+    "stages": [],
+    "sectors": [
+      "software",
+      "hardware"
+    ],
+    "focus": "Recurring-revenue software and hardware businesses can seek debt financing based on their financial history.",
+    "constraint": "Requires at least $200,000 ARR, five paying customers and a qualifying presence in the US, Canada or Australia. Model repayment costs.",
+    "check": null,
+    "source": "https://www.lightercapital.com/",
+    "route": "https://www.lightercapital.com/",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "为有持续性收入的软件与硬件公司提供债务融资，依据历史财务数据评估。",
+    "constraintZh": "年经常性收入至少 20 万美元，付费客户至少 5 家，并在美国、加拿大或澳大利亚有符合要求的业务实体。请测算还款成本。"
+  },
+  {
+    "id": "tinyseed",
+    "name": "TinySeed",
+    "type": "accelerator",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [
+      "software"
+    ],
+    "focus": "A one-year remote accelerator for capital-efficient SaaS businesses, with a preference for recurring revenue and customer traction.",
+    "constraint": "The site lists February 2027 for the next opening. Requires a US C corporation or willingness to reincorporate. Confirm Delaware requirements, 10–12% equity and how the $7,450 per-founder fee is offset.",
+    "check": {
+      "currency": "USD",
+      "min": 120000,
+      "max": 220000,
+      "url": "https://tinyseed.com/program",
+      "note": "Per company before any program fee adjustment.",
+      "noteZh": "按每家公司的投资计算，未抵扣项目费用。"
+    },
+    "source": "https://tinyseed.com/program",
+    "route": "https://tinyseed.com/program",
+    "access": "info",
+    "people": [
+      {
+        "name": "Rob Walling",
+        "role": "Co-founder",
+        "url": "https://tinyseed.com/about"
+      },
+      {
+        "name": "Einar Vollset",
+        "role": "Co-founder",
+        "url": "https://tinyseed.com/about"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为注重资金使用效率的 SaaS 公司提供一年远程加速计划，偏好已有持续收入和客户增长的团队。",
+    "constraintZh": "官网列明下一次开放申请为 2027 年 2 月。须为美国 C 型公司或愿意重新注册。请确认特拉华州注册要求、10% 至 12% 股权条款，以及每名创始人 7,450 美元的项目费如何抵扣。"
+  },
+  {
+    "id": "bdc-seed-venture-fund",
+    "name": "BDC Capital Seed Venture Fund",
+    "type": "public",
+    "markets": [],
+    "countries": [
+      "CA"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [
+      "software",
+      "hardware",
+      "ai",
+      "deeptech",
+      "food",
+      "climate",
+      "health"
+    ],
+    "focus": "Canadian seed funding spans software and hardware, including robotics, agricultural technology, climate, cloud infrastructure and healthcare.",
+    "constraint": "Show how your Canadian startup can scale. The fund works with incubators, accelerators and angel investors across Canada.",
+    "check": null,
+    "source": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/seed-fund",
+    "route": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/seed-fund",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Mark Smith",
+        "role": "Partner and Team Lead",
+        "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/seed-fund"
+      },
+      {
+        "name": "Dinar Ahmed",
+        "role": "Partner",
+        "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/funds/seed-fund"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "加拿大种子基金，投资软硬件，涵盖机器人、农业科技、气候、云基础设施及医疗。",
+    "constraintZh": "说明企业如何在加拿大起步并扩大规模。该基金与加拿大全国的孵化器、加速器及天使投资人合作。"
+  },
+  {
+    "id": "panache-ventures",
+    "name": "Panache Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "CA"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "A Canadian first institutional investor that considers ambitious companies across sectors at pre-seed and seed.",
+    "constraint": "Use the deck submission link and explain the Canadian connection. Confirm currency before relying on the quoted cheque ceiling.",
+    "check": null,
+    "source": "https://www.panache.vc/",
+    "route": "https://www.panache.vc/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Sarah Willson",
+        "role": "Principal",
+        "url": "https://www.panache.vc/team"
+      },
+      {
+        "name": "Domenic Del Vecchio",
+        "role": "Principal",
+        "url": "https://www.panache.vc/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "加拿大跨行业早期基金，常在种子前轮或种子轮成为首家机构投资者。",
+    "constraintZh": "通过官网提交融资材料，说明与加拿大的联系。将投资上限纳入融资计划前，先确认币种。"
+  },
+  {
+    "id": "angelhub-mexico",
+    "name": "AngelHub México",
+    "type": "network",
+    "markets": [
+      "latam"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "A Mexico-based angel club assesses regional or globally scalable ventures from Mexico and the rest of Latin America.",
+    "constraint": "Document product validation and how the full-time founding team covers several functions. Look for the startup investment application.",
+    "check": null,
+    "source": "https://www.angelhub.mx/",
+    "route": "https://www.angelhub.mx/",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "墨西哥天使投资俱乐部，关注墨西哥及拉美其他地区可拓展至区域或全球市场的初创企业。",
+    "constraintZh": "提供产品验证数据，说明全职创始团队的专业分工。请选择创业项目申请入口，避免误入投资人会员申请。"
+  },
+  {
+    "id": "astella",
+    "name": "Astella",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "BR"
+    ],
+    "stages": [],
+    "sectors": [],
+    "focus": "Invests in early Brazilian technology businesses and invites founders to introduce their companies directly.",
+    "constraint": "Describe the Brazilian market opportunity and use the founder form on the Portuguese contact page.",
+    "check": null,
+    "source": "https://www.astella.com.br/",
+    "route": "https://www.astella.com.br/contato",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Edson Rigonatti",
+        "role": "General Partner",
+        "url": "https://www.astella.com.br/time"
+      },
+      {
+        "name": "Marcelo Sato",
+        "role": "General Partner",
+        "url": "https://www.astella.com.br/time"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "关注巴西早期科技公司，创始人可以直接介绍业务。",
+    "constraintZh": "说明巴西市场机会，在葡萄牙语联系页中选择创始人表单。"
+  },
+  {
+    "id": "dalus-capital",
+    "name": "Dalus Capital",
+    "type": "impact",
+    "markets": [
+      "latam"
+    ],
+    "countries": [],
+    "stages": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sectors": [
+      "climate"
+    ],
+    "focus": "Invests in Latin American technology companies addressing inclusion, climate innovation or business productivity.",
+    "constraint": "The fund expects a validated product and customer traction. Confirm the currency of its initial investment range.",
+    "check": null,
+    "source": "https://www.daluscapital.com/about",
+    "route": "https://www.daluscapital.com/about",
+    "access": "info",
+    "people": [
+      {
+        "name": "Diego Serebrisky",
+        "role": "Co-Founder and Managing Partner",
+        "url": "https://www.daluscapital.com/about"
+      }
+    ],
+    "evidence": [
+      "https://www.daluscapital.com/faqs"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资以科技促进普惠发展、气候创新或企业提效的拉美公司。",
+    "constraintZh": "需有经过验证的产品和客户进展。请确认官网所列首笔投资金额的币种。"
+  },
+  {
+    "id": "magma-partners",
+    "name": "Magma Partners",
+    "type": "vc",
+    "markets": [
+      "latam"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "general",
+      "fintech",
+      "commerce"
+    ],
+    "focus": "This generalist fund backs scalable Latin American technology startups, particularly fintech, insurance technology and marketplaces.",
+    "constraint": "Its Magma Memo asks how revenue could reach $25 million in five to ten years. A warm introduction is optional.",
+    "check": null,
+    "source": "https://magmapartners.com/",
+    "route": "https://magmapartners.com/magma-memo/home",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Nathan Lustig",
+        "role": "Managing Partner",
+        "url": "https://magmapartners.com/team"
+      },
+      {
+        "name": "Pedro Pablo Del Campo",
+        "role": "Partner",
+        "url": "https://magmapartners.com/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资可规模化的拉美科技企业，尤其关注金融科技、保险科技和交易平台。",
+    "constraintZh": "在 Magma Memo 中说明如何在五至十年内达到 2,500 万美元营收。无需熟人引荐。"
+  },
+  {
+    "id": "maya-capital",
+    "name": "MAYA Capital",
+    "type": "vc",
+    "markets": [
+      "latam"
+    ],
+    "countries": [],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Backs Latin American founders at their first institutional round and supports hiring, sales strategy and subsequent financing.",
+    "constraint": "Check whether you are still at the first institutional round and need a lead investor.",
+    "check": null,
+    "source": "https://www.maya.capital/about-us",
+    "route": "https://www.maya.capital/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Lara Lemann",
+        "role": "General Partner",
+        "url": "https://www.maya.capital/team"
+      },
+      {
+        "name": "Monica Saggioro",
+        "role": "General Partner",
+        "url": "https://www.maya.capital/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资拉美创业团队的首轮机构融资，并协助招聘、销售和后续融资。",
+    "constraintZh": "确认本次是否为首次机构融资，以及是否需要领投方。"
+  },
+  {
+    "id": "kaszek",
+    "name": "Kaszek",
+    "type": "vc",
+    "markets": [
+      "latam"
+    ],
+    "countries": [],
+    "stages": [
+      "idea",
+      "pre-seed",
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sectors": [
+      "general",
+      "fintech",
+      "health",
+      "education",
+      "commerce",
+      "software"
+    ],
+    "focus": "Technology investments range from first rounds through pre-IPO financing across consumer and enterprise markets in Latin America.",
+    "constraint": "Latin America is usually the first target market. Identify whether you need the early-stage or opportunity fund.",
+    "check": null,
+    "source": "https://www.kaszek.com/",
+    "route": "https://www.kaszek.com/get-in-touch/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Hernan Kazah",
+        "role": "Co-Founder and Managing Partner",
+        "url": "https://www.kaszek.com/people/"
+      },
+      {
+        "name": "Nicolas Szekasy",
+        "role": "Co-Founder and Managing Partner",
+        "url": "https://www.kaszek.com/people/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "面向拉美消费和企业市场的科技公司，覆盖首轮融资至上市前融资。",
+    "constraintZh": "通常要求首先面向拉美市场。请根据轮次区分早期基金与后期机会基金。"
+  },
+  {
+    "id": "precursor-ventures",
+    "name": "Precursor Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "US",
+      "CA",
+      "MX"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "general",
+      "fintech"
+    ],
+    "focus": "Early checks back founders testing the product, market or business model before finding product-market fit.",
+    "constraint": "Primary focus is US, Canadian and Mexican headquarters, with possible global fintech exceptions. Check its active portfolio for conflicts.",
+    "check": {
+      "currency": "USD",
+      "min": 250000,
+      "max": 500000,
+      "url": "https://www.precursorvc.com/investment-criteria/",
+      "note": "Typical investment in a round of at least $500,000.",
+      "noteZh": "典型单笔出资额，要求整轮融资至少 50 万美元。",
+      "indicative": true
+    },
+    "source": "https://www.precursorvc.com/investment-criteria/",
+    "route": "https://www.precursorvc.com/startup.html",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Charles Hudson",
+        "role": "Founder and Managing Partner",
+        "url": "https://precursorvc.com/team/charles-hudson/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "支持仍在探索产品与市场契合度的团队验证产品、市场或商业模式。",
+    "constraintZh": "主要关注总部在美国、加拿大或墨西哥的企业，其他地区的金融科技公司可能获例外考虑。请先排查与其在投项目的竞争关系。"
+  },
+  {
+    "id": "wefunder-community",
+    "name": "Wefunder Community Round",
+    "type": "crowdfunding",
+    "markets": [],
+    "countries": [
+      "US"
+    ],
+    "stages": [],
+    "sectors": [],
+    "focus": "A crowdfunding route for US entities seeking capital from customers and community members, including companies with overseas founders.",
+    "constraint": "Confirm US use-of-proceeds and sector requirements. Review the 7.9% successful Reg CF raise fee and annual administration costs.",
+    "check": null,
+    "source": "https://help.wefunder.com/hc/t6vc02j1gl/en/article/0a9eb1a9-1-eligibility-requirements",
+    "route": "https://wefunder.com/raise",
+    "access": "info",
+    "people": [],
+    "evidence": [
+      "https://wefunder.com/setup/private/faq",
+      "https://wefunder.com/pricing/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "帮助美国注册企业面向客户和社群众筹，创始人可居住在海外。",
+    "constraintZh": "核对美国境内资金用途及行业限制。Reg CF 众筹成功后收取 7.9% 的费用，另需确认年度管理费。"
+  },
+  {
+    "id": "allied-venture-partners",
+    "name": "Allied Venture Partners",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "software",
+      "ai",
+      "fintech",
+      "logistics",
+      "commerce"
+    ],
+    "focus": "A Canadian angel syndicate co-invests in infrastructure software companies with technical teams and early customer validation.",
+    "constraint": "Requires US or Canadian registration and operations, pro-rata rights and a separate lead. Post-money valuation cannot exceed US$25 million.",
+    "focusZh": "加拿大天使投资联盟，跟投拥有技术团队、已获早期客户验证的基础设施软件公司。",
+    "constraintZh": "企业须在美国或加拿大注册并运营，需另有领投方并提供按比例跟投资格。投后估值上限为 2,500 万美元。",
+    "check": {
+      "currency": "USD",
+      "min": 100000,
+      "max": 350000,
+      "url": "https://www.allied.vc/thesis",
+      "note": "Typical co-investment varies by stage and traction.",
+      "noteZh": "常见跟投金额随融资阶段及业务进展变化。",
+      "indicative": true
+    },
+    "source": "https://www.allied.vc/thesis",
+    "route": "https://www.allied.vc/thesis",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Matt Wilson",
+        "role": "Founder and Managing Director",
+        "url": "https://www.allied.vc/"
+      }
+    ],
+    "checked": "2026-12-25"
+  }
+]

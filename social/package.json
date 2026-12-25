@@ -1,0 +1,19 @@
+{
+  "name": "pinebrief-bulletin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fedify/cfworkers": "2.4.7",
+    "@fedify/fedify": "2.4.7",
+    "@fedify/vocab": "2.4.7",
+    "temporal-polyfill": "1.0.9"
+  },
+  "overrides": {
+    "es-toolkit": "1.53.1",
+    "@opentelemetry/sdk-metrics": "2.12.2"
+  }
+}

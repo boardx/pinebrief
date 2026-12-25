@@ -1,0 +1,473 @@
+[
+  {
+    "id": "y-combinator",
+    "name": "Y Combinator",
+    "type": "accelerator",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "idea",
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs very early companies from around the world, including teams still testing an idea.",
+    "focusZh": "面向全球极早期团队，仍在验证想法的创业者也可申请。",
+    "constraint": "The $500,000 standard package comprises two SAFEs. Dilution can exceed 7%. Check parent jurisdiction and San Francisco attendance.",
+    "constraintZh": "标准方案共 50 万美元，由两份 SAFE 组成，合计稀释可能超过 7%。先核实母公司注册地及旧金山线下参与要求。",
+    "check": null,
+    "source": "https://www.ycombinator.com/faq",
+    "route": "https://www.ycombinator.com/apply",
+    "access": "apply",
+    "evidence": [
+      "https://www.ycombinator.com/deal"
+    ],
+    "people": [
+      {
+        "name": "Garry Tan",
+        "role": "President & CEO",
+        "url": "https://www.ycombinator.com/people"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "seedcamp",
+    "name": "Seedcamp",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "stages": [
+      "idea",
+      "pre-seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "First checks for technology founders with a European connection, from idea to early revenue.",
+    "focusZh": "关注与欧洲有紧密联系的科技创始人，从想法期到早期营收均可研究。",
+    "constraint": "Explain the European connection or Israel base and verify whether the fund can lead your round.",
+    "constraintZh": "说明欧洲业务关联或以色列运营基础，并确认基金能否领投本轮。",
+    "check": {
+      "currency": "USD",
+      "min": 350000,
+      "max": 1250000,
+      "url": "https://seedcamp.com/faqs/",
+      "note": "Typical first investment",
+      "noteZh": "通常的首笔投资范围。",
+      "indicative": true
+    },
+    "source": "https://seedcamp.com/faqs/",
+    "route": "https://seedcamp.com/",
+    "access": "info",
+    "evidence": [],
+    "people": [
+      {
+        "name": "Reshma Sohoni",
+        "role": "Co-Founder & Managing Partner",
+        "url": "https://seedcamp.com/our-team/"
+      },
+      {
+        "name": "Carlos Eduardo Espinal",
+        "role": "Managing Partner",
+        "url": "https://seedcamp.com/our-team/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "partialStage": true
+  },
+  {
+    "id": "hustle-fund",
+    "name": "Hustle Fund",
+    "type": "vc",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "stages": [
+      "pre-seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Writes first checks at pre-seed across sectors, with particular interest in how teams acquire customers.",
+    "focusZh": "跨行业投资种子前轮，重视创始团队获取客户的能力。",
+    "constraint": "First investments are pre-seed only. Excludes pharmaceuticals, medical devices and physical retail. Reconfirm current markets.",
+    "constraintZh": "首次投资限种子前轮，不投制药、医疗器械和线下零售。申请前核对当前地区范围。",
+    "check": {
+      "currency": "USD",
+      "min": 150000,
+      "max": 150000,
+      "url": "https://www.hustlefund.vc/faq",
+      "note": "First check, not the full round",
+      "noteZh": "首次出资金额，不代表整轮融资。"
+    },
+    "source": "https://www.hustlefund.vc/faq",
+    "route": "https://www.hustlefund.vc/",
+    "access": "apply",
+    "evidence": [
+      "https://www2.hustlefund.vc/faq"
+    ],
+    "people": [
+      {
+        "name": "Eric Bahn",
+        "role": "Co-Founder & General Partner",
+        "url": "https://www.hustlefund.vc/team"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "antler",
+    "name": "Antler",
+    "type": "vc",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "idea",
+      "pre-seed",
+      "series-a",
+      "series-b"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Offers a pathway for founders starting a company and a separate one for companies raising expansion capital.",
+    "focusZh": "设有从想法到种子前轮的创业通道，以及面向扩张期企业的独立通道。",
+    "constraint": "Choose the relevant city or growth track. Local terms and eligibility differ across programs.",
+    "constraintZh": "先选择目标城市或成长投资通道，各地条款和资格要求不同。",
+    "check": null,
+    "source": "https://www.antler.co/pitch",
+    "route": "https://www.antler.co/pitch",
+    "access": "apply",
+    "evidence": [
+      "https://www.antler.co/"
+    ],
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "pvs-investments",
+    "name": "Pjotr van Schothorst",
+    "type": "angel",
+    "markets": [
+      "north-america"
+    ],
+    "countries": [
+      "NL",
+      "DE",
+      "BE",
+      "FR",
+      "AT",
+      "CH",
+      "LU",
+      "GB",
+      "IE"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "climate",
+      "deeptech",
+      "hardware"
+    ],
+    "focus": "Through PVS Investments, backs technical founders working on industrial decarbonization, advanced materials and clean energy.",
+    "focusZh": "通过 PVS Investments 投资工业减碳、先进材料和清洁能源领域的技术团队。",
+    "constraint": "Follows a lead. Focus is Western Europe and North America. Software-only companies are excluded.",
+    "constraintZh": "主要跟投西欧及北美公司，排除纯软件业务。需有技术创始人。",
+    "check": {
+      "currency": "EUR",
+      "min": 50000,
+      "max": 150000,
+      "url": "https://pvs-investments.com/",
+      "note": "Individual investment",
+      "noteZh": "个人出资额。",
+      "indicative": true
+    },
+    "source": "https://pvs-investments.com/",
+    "route": "https://pvs-investments.com/",
+    "access": "apply",
+    "evidence": [],
+    "people": [
+      {
+        "name": "Pjotr van Schothorst",
+        "role": "Angel investor",
+        "url": "https://pvs-investments.com/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "techstars",
+    "name": "Techstars",
+    "type": "accelerator",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Mentorship and early funding through programs organized around specific cities and industries.",
+    "focusZh": "提供早期资金和导师支持，项目按城市和行业划分。",
+    "constraint": "Review each program’s location, required presence and investment terms. International applicants must check eligibility.",
+    "constraintZh": "逐个项目确认举办地、到场要求和投资条款，跨境申请需另查资格。",
+    "check": null,
+    "source": "https://www.techstars.com/faq",
+    "route": "https://www.techstars.com/accelerators",
+    "access": "apply",
+    "evidence": [
+      "https://www.techstars.com/newsroom/investment-terms"
+    ],
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "five-hundred-global",
+    "name": "500 Global",
+    "type": "vc",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "The flagship strategy looks for technology founders across borders, beginning at pre-seed.",
+    "focusZh": "旗舰策略从种子前轮开始，跨地区关注科技创业团队。",
+    "constraint": "The San Francisco fellowship is one route. Check residency, application window and whether program terms fit.",
+    "constraintZh": "旧金山驻地项目是渠道之一。请确认驻地要求、申请时间和具体投资方案。",
+    "check": null,
+    "source": "https://500.co/strategy/flagship",
+    "route": "https://500.co/founders/flagship",
+    "access": "apply",
+    "evidence": [
+      "https://500.co/founders"
+    ],
+    "people": [],
+    "checked": "2026-12-25",
+    "partialStage": true
+  },
+  {
+    "id": "entrepreneurs-first",
+    "name": "Entrepreneurs First",
+    "type": "accelerator",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "idea"
+    ],
+    "sectors": [],
+    "focus": "Helps individuals find co-founders and test startup ideas at the very beginning of company formation.",
+    "focusZh": "面向个人创始人，支持匹配联合创始人和验证最初的创业想法。",
+    "constraint": "Check which hub will accept your application, relocation needs and visa arrangements. Participation does not ensure funding.",
+    "constraintZh": "核对可申请的城市、搬迁与签证要求。入选项目不保证获得投资。",
+    "check": null,
+    "source": "https://www.joinef.com/",
+    "route": "https://apply.joinef.com/",
+    "access": "apply",
+    "evidence": [],
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "sosv-hax",
+    "name": "SOSV · HAX",
+    "type": "accelerator",
+    "markets": [],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "hardware",
+      "climate",
+      "deeptech",
+      "health"
+    ],
+    "focus": "Funds hard-tech prototypes that address industrial sustainability or health, with engineering and lab support.",
+    "focusZh": "支持面向工业可持续发展和健康领域的硬科技原型研发，提供实验室和工程资源。",
+    "constraint": "Confirm residency and geography. Official FAQ and program pages list different funding ceilings. Verify terms directly.",
+    "constraintZh": "需确认地区和驻地要求。官网项目页和常见问题页的投资上限不一致，需另行核对。",
+    "check": null,
+    "source": "https://hax.co/faq/",
+    "route": "https://sosv.com/apply/",
+    "access": "apply",
+    "evidence": [
+      "https://hax.co/program/",
+      "https://sosv.com/"
+    ],
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "philipp-angermann",
+    "name": "Philipp Angermann",
+    "type": "angel",
+    "markets": [
+      "europe"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "fintech",
+      "software"
+    ],
+    "focus": "Invests through PA Ventures in European fintech and B2B software, particularly in German-speaking markets.",
+    "focusZh": "通过 PA Ventures 关注欧洲金融科技和企业软件，重点是德语区。",
+    "constraint": "This range covers a personal check. The syndicate has separate terms and a different check size.",
+    "constraintZh": "这里列的是个人投资额。联合投资的金额与条款另计。",
+    "check": {
+      "currency": "EUR",
+      "min": 10000,
+      "max": 25000,
+      "url": "https://pa.ventures/",
+      "note": "Personal check only",
+      "noteZh": "只含个人出资。",
+      "indicative": true
+    },
+    "source": "https://pa.ventures/",
+    "route": "https://pa.ventures/",
+    "access": "apply",
+    "evidence": [],
+    "people": [
+      {
+        "name": "Philipp Angermann",
+        "role": "Angel investor",
+        "url": "https://pa.ventures/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "chris-rohrer",
+    "name": "Chris Rohrer",
+    "type": "angel",
+    "markets": [
+      "europe"
+    ],
+    "countries": [
+      "US"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "consumer",
+      "hardware",
+      "ai",
+      "fintech",
+      "commerce",
+      "web3"
+    ],
+    "focus": "Invests in AI for commerce, financial technology, physical consumer products and direct-to-consumer brands.",
+    "focusZh": "关注商业场景中的 AI、金融科技、消费硬件和直接面向消费者的品牌。",
+    "constraint": "Does not price or lead rounds. Show signed contracts, customer traction or revenue.",
+    "constraintZh": "不领投或定价。准备已签合同、客户增长或营收证明。",
+    "check": null,
+    "source": "https://rohrer.vc/",
+    "route": "https://rohrer.vc/",
+    "access": "contact",
+    "evidence": [],
+    "people": [
+      {
+        "name": "Chris Rohrer",
+        "role": "Angel investor",
+        "url": "https://rohrer.vc/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "ashleigh-ainsley",
+    "name": "Ashleigh Ainsley",
+    "type": "angel",
+    "markets": [],
+    "countries": [
+      "GB"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "ai",
+      "software"
+    ],
+    "focus": "Looks for technology that improves acquisition, retention or margins and for founders overlooked by traditional capital.",
+    "focusZh": "关注能降低获客成本、提高留存或改善利润率的技术，以及容易被忽视的创业者。",
+    "constraint": "UK is common to both geographic statements on the site. Confirm any other market before applying.",
+    "constraintZh": "官网两处地域说明都提到英国，其他地区的范围有出入，申请前需确认。",
+    "check": null,
+    "source": "https://www.akainsley.com/investing",
+    "route": "https://www.akainsley.com/investing",
+    "access": "apply",
+    "evidence": [],
+    "people": [
+      {
+        "name": "Ashleigh Ainsley",
+        "role": "Angel investor",
+        "url": "https://www.akainsley.com/investing"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "launch",
+    "name": "LAUNCH",
+    "type": "accelerator",
+    "markets": [],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Offers founder education, an accelerator and direct investment routes for founders at different stages of traction.",
+    "focusZh": "按业务进展提供创始人课程、加速器和直接投资等不同路径。",
+    "constraint": "Check geographic eligibility, possible tuition and equity terms for the route you choose.",
+    "constraintZh": "先确认所在市场能否参加，核对各通道可能涉及的学费和股权条款。",
+    "check": null,
+    "source": "https://launch.co/",
+    "route": "https://launch.co/",
+    "access": "apply",
+    "evidence": [
+      "https://launch.co/blog/launch-accelerator-explained"
+    ],
+    "people": [
+      {
+        "name": "Jason Calacanis",
+        "role": "Founder & CEO",
+        "url": "https://launch.co/"
+      }
+    ],
+    "checked": "2026-12-25"
+  }
+]

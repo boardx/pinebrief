@@ -1,0 +1,109 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "pinebrief-grants",
+  "main": "src/index.ts",
+  "vars": {
+    "STRIPE_PORTAL_CONFIGURATION": "REPLACE_WITH_PORTAL_CONFIGURATION_ID"
+  },
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/",
+      "/registry.json"
+    ]
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "RADAR",
+        "class_name": "Radar"
+      },
+      {
+        "name": "DESK",
+        "class_name": "Desk"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Radar",
+        "Desk"
+      ]
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "LIMIT",
+      "namespace_id": "26122401",
+      "simple": {
+        "limit": 90,
+        "period": 60
+      }
+    },
+    {
+      "name": "MUTATE",
+      "namespace_id": "26122402",
+      "simple": {
+        "limit": 12,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "13 */4 * * *"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": false
+    }
+  },
+  "minify": true,
+  "vectorize": [
+    {
+      "binding": "VECTORS",
+      "index_name": "pinebrief-matches"
+    }
+  ],
+  "workflows": [
+    {
+      "binding": "PIPELINE",
+      "name": "pinebrief-digest",
+      "class_name": "IndexWorkflow"
+    }
+  ],
+  "queues": {
+    "producers": [
+      {
+        "queue": "pinebrief-events",
+        "binding": "EVENTS"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "pinebrief-events",
+        "max_batch_size": 1,
+        "max_batch_timeout": 3,
+        "max_retries": 3,
+        "max_concurrency": 1,
+        "retry_delay": 60
+      }
+    ]
+  }
+}

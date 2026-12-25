@@ -1,0 +1,366 @@
+[
+  {
+    "id": "aadil-mamujee",
+    "name": "Aadil Mamujee",
+    "type": "angel",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [
+      "web3"
+    ],
+    "focus": "Invests worldwide with interests in crypto, the future of work and technology adoption in African emerging markets.",
+    "constraint": "His public page shares fundraising resources. Confirm the current round preference and submission channel.",
+    "focusZh": "在全球开展投资，关注加密技术、未来工作方式，以及非洲新兴市场的技术应用。",
+    "constraintZh": "个人网站提供融资准备资料。请另行确认当前轮次偏好和材料提交渠道。",
+    "check": null,
+    "source": "https://aadil.blog/angel/",
+    "route": "https://aadil.blog/angel/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Aadil Mamujee",
+        "role": "Angel investor",
+        "url": "https://aadil.blog/angel/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "ivan-montoya",
+    "name": "Ivan Montoya",
+    "type": "angel",
+    "markets": [
+      "latam"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Has backed Latin American founders personally at pre-seed and seed, drawing on connections in Silicon Valley.",
+    "constraint": "He now runs NuMundo Ventures. Confirm whether he still takes personal pitches separately from the fund.",
+    "focusZh": "曾以个人身份投资拉美的种子前轮和种子轮团队，在硅谷拥有合作网络。",
+    "constraintZh": "目前管理 NuMundo Ventures。请确认他是否仍在基金之外单独接受个人投资提案。",
+    "check": null,
+    "source": "https://numundoventures.com/",
+    "evidence": [
+      "https://numundoventures.com/team/"
+    ],
+    "route": "https://numundoventures.com/team/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Ivan Montoya",
+        "role": "Angel investor",
+        "url": "https://numundoventures.com/team/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "dong-nguyen-xuan",
+    "name": "Dong Nguyen Xuan",
+    "type": "angel",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "VN"
+    ],
+    "stages": [
+      "idea",
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "consumer",
+      "commerce",
+      "media"
+    ],
+    "focus": "Backs digital consumer businesses, including gaming, e-commerce and media, in Vietnam and across Southeast Asia.",
+    "constraint": "Prioritizes founders in Vietnam or of Vietnamese origin expanding within Southeast Asia. Larger rounds go through VIC Partners.",
+    "focusZh": "关注越南及东南亚的数字消费业务，包括游戏、电商和数字媒体。",
+    "constraintZh": "优先考虑在越南创业或有越南背景、正拓展东南亚市场的创始人。更大规模融资由 VIC Partners 评审。",
+    "check": null,
+    "source": "https://dong.vc/work-with-me.html",
+    "route": "https://dong.vc/work-with-me.html",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Dong Nguyen Xuan",
+        "role": "Angel investor",
+        "url": "https://dong.vc/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "ken-kencevski",
+    "name": "Ken Kencevski",
+    "type": "angel",
+    "markets": [
+      "north-america"
+    ],
+    "countries": [
+      "AU",
+      "NZ"
+    ],
+    "stages": [
+      "pre-seed"
+    ],
+    "sectors": [
+      "health",
+      "fintech",
+      "education",
+      "logistics"
+    ],
+    "focus": "Supports pre-seed technology companies in Australia, New Zealand and North America, including health, finance, transport and education.",
+    "constraint": "Confirm the valuation ceiling and currency directly. His personal investment limit differs from that of his investor group.",
+    "focusZh": "支持澳大利亚、新西兰及北美种子前轮科技企业，关注健康、金融、交通及教育。",
+    "constraintZh": "请直接确认估值上限和币种。个人出资上限与其联合投资团体的上限不同。",
+    "check": null,
+    "source": "https://ken.au/",
+    "evidence": [
+      "https://ken.au/kens-investment-guide"
+    ],
+    "route": "https://ken.au/kens-investment-guide",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Ken Kencevski",
+        "role": "Angel investor",
+        "url": "https://ken.au/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "ankur-mukherjee",
+    "name": "Ankur Mukherjee",
+    "type": "angel",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [
+      "idea",
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "ai",
+      "education",
+      "consumer",
+      "food"
+    ],
+    "focus": "Invests personal capital in Indian teams building AI products, education technology, consumer brands and agricultural technology.",
+    "constraint": "A short description can start the process. Founders can submit before product launch or revenue.",
+    "focusZh": "以个人资金支持印度的人工智能、教育科技、消费品牌及农业科技创业团队。",
+    "constraintZh": "可先提交简短的项目介绍，无须等到产品上线或产生收入。",
+    "check": {
+      "currency": "INR",
+      "min": 2000000,
+      "max": 10000000,
+      "url": "https://ankurmukherjee.com/",
+      "note": "Personal investment range of 20 lakh to 1 crore rupees",
+      "noteZh": "个人出资额 200 万至 1,000 万印度卢比。"
+    },
+    "source": "https://ankurmukherjee.com/",
+    "route": "https://ankurmukherjee.com/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Ankur Mukherjee",
+        "role": "Angel investor",
+        "url": "https://ankurmukherjee.com/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "lav-kush",
+    "name": "Lav Kush",
+    "type": "angel",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "software",
+      "ai",
+      "education",
+      "health",
+      "consumer"
+    ],
+    "focus": "Prioritizes India and business customers, with interests in software subscriptions, AI, consumer technology, education and health.",
+    "constraint": "Answer his investment questions before booking a pitch. He declines confidentiality agreements before the first call.",
+    "focusZh": "优先考虑印度市场和企业客户，关注订阅软件、人工智能、消费科技、教育及健康。",
+    "constraintZh": "须先回答投资问题再预约路演。他不在首次通话前签署保密协议。",
+    "check": null,
+    "source": "https://lavkush.co.in/angel-investing/",
+    "route": "https://lavkush.co.in/angel-investing/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Lav Kush",
+        "role": "Angel investor",
+        "url": "https://lavkush.co.in/angel-investing/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "swadharma-source-ventures",
+    "name": "Swadharma Source Ventures",
+    "type": "family",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "fintech",
+      "consumer",
+      "deeptech",
+      "ai"
+    ],
+    "focus": "The Sahu Group family office backs Indian founders building financial infrastructure, consumer brands, AI and advanced technologies.",
+    "constraint": "Its published investment figure is an average. Confirm the direct allocation separately from potential co-investment.",
+    "focusZh": "Sahu 集团家族办公室，支持印度的金融基础设施、消费品牌、人工智能和前沿科技团队。",
+    "constraintZh": "官网公布的出资额为平均值。请分别确认家族办公室直接出资及潜在跟投的额度。",
+    "check": null,
+    "source": "https://www.ssv.fund/",
+    "evidence": [
+      "https://www.ssv.fund/contact"
+    ],
+    "route": "https://www.ssv.fund/contact",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Shrishti Sahu",
+        "role": "Managing Partner",
+        "url": "https://www.ssv.fund/investors"
+      },
+      {
+        "name": "Utkarsh Sahu",
+        "role": "Partner",
+        "url": "https://www.ssv.fund/investors"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "insist-invest",
+    "name": "Insist Invest",
+    "type": "family",
+    "markets": [],
+    "countries": [
+      "IN",
+      "US"
+    ],
+    "stages": [],
+    "sectors": [
+      "hardware",
+      "ai",
+      "health",
+      "climate"
+    ],
+    "focus": "The Suresh family invests in early-stage robotics, AI, healthcare and sustainability companies in India and the US.",
+    "constraint": "Specify the direct startup opportunity and round. The family office also invests indirectly through growth funds.",
+    "focusZh": "Suresh 家族关注印度和美国的早期机器人、人工智能、医疗健康及可持续发展企业。",
+    "constraintZh": "请明确说明本轮寻求的是企业直接投资。该家族办公室也通过成长基金间接投资。",
+    "check": null,
+    "source": "https://insistfamilyoffice.com/",
+    "route": "https://insistfamilyoffice.com/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "R Suresh",
+        "role": "Chairman",
+        "url": "https://insistfamilyoffice.com/"
+      },
+      {
+        "name": "Arjun Suresh",
+        "role": "Managing Partner",
+        "url": "https://insistfamilyoffice.com/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "batalla-family",
+    "name": "Batalla Family Office",
+    "type": "family",
+    "markets": [],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "ai",
+      "web3"
+    ],
+    "focus": "The Latin American family office evaluates early technologies, including AI, decentralized infrastructure and digital ownership.",
+    "constraint": "Eligible locations are unspecified. The published process requires a full deck and video pitch, including projections.",
+    "focusZh": "这家拉美家族办公室关注人工智能、去中心化基础设施和数字所有权等早期技术方向。",
+    "constraintZh": "未披露投资地域范围。申请须提供完整融资材料和路演视频，并说明财务预测。",
+    "check": null,
+    "source": "https://batallafamily.com/",
+    "evidence": [
+      "https://batallafamily.com/apply"
+    ],
+    "route": "https://batallafamily.com/apply",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "c-square-capital",
+    "name": "C Square Capital",
+    "type": "family",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "software",
+      "ai",
+      "health",
+      "fintech"
+    ],
+    "focus": "Invests family capital worldwide in enterprise technology, AI, biotech, financial technology and infrastructure.",
+    "constraint": "Show early traction such as paying customers. Include evidence of demand and the round details in your deck.",
+    "focusZh": "以家族资金在全球投资企业技术、人工智能、生物科技、金融科技及基础设施。",
+    "constraintZh": "须有付费客户等早期市场验证，并在融资材料中说明需求依据和本轮融资详情。",
+    "check": {
+      "currency": "EUR",
+      "min": 10000,
+      "max": 50000,
+      "url": "https://csquarecap.com/",
+      "note": "Initial capital per company",
+      "noteZh": "每家公司的首次出资。"
+    },
+    "source": "https://csquarecap.com/",
+    "route": "https://csquarecap.com/",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25"
+  }
+]

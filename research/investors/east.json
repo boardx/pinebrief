@@ -1,0 +1,538 @@
+[
+  {
+    "id": "cm-venture",
+    "name": "CM Venture Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "CN"
+    ],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "ai",
+      "deeptech",
+      "climate",
+      "hardware"
+    ],
+    "focus": "Backs industrial technology in China, including advanced materials, AI, robotics and energy solutions.",
+    "constraint": "Requires an established China presence and technical validation beyond proof of concept. Targets early stage through early growth.",
+    "focusZh": "投资在中国开展业务的工业科技企业，覆盖新材料、人工智能、机器人和能源。",
+    "constraintZh": "企业须在中国已有业务基础，技术验证须超越概念验证阶段。主要关注早期至成长期初期。",
+    "check": {
+      "currency": "USD",
+      "min": 2000000,
+      "max": 5000000,
+      "url": "https://cmventure.net/select/",
+      "note": "Typical first investment",
+      "noteZh": "典型首次出资额。",
+      "indicative": true
+    },
+    "source": "https://cmventure.net/select/",
+    "evidence": [
+      "https://cmventure.net/"
+    ],
+    "route": "https://cmventure.net/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Min Zhou",
+        "role": "Co-founder and CEO",
+        "url": "https://cmventure.net/team/"
+      },
+      {
+        "name": "Patrick Berbon",
+        "role": "Co-founder and Managing Partner",
+        "url": "https://cmventure.net/team/"
+      },
+      {
+        "name": "Michelle Hua",
+        "role": "Managing Partner",
+        "url": "https://cmventure.net/team/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "edgeventures-china",
+    "name": "EdgeVentures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "CN"
+    ],
+    "stages": [
+      "series-a"
+    ],
+    "sectors": [
+      "deeptech",
+      "consumer"
+    ],
+    "focus": "Focuses on domestic Chinese founders developing internet businesses, advanced technology and consumer services. Check which rounds the current vehicle accepts.",
+    "constraint": "Confirm the fund and stage. Selected hard-tech companies have a separate ceiling of CNY 50 million.",
+    "focusZh": "关注中国本土互联网、高科技及消费服务创业者，具体可投轮次请单独确认。",
+    "constraintZh": "请确认具体基金和轮次。专项硬科技项目另有人民币 5,000 万元的单家公司上限。",
+    "check": {
+      "currency": "CNY",
+      "min": 2000000,
+      "max": 20000000,
+      "url": "https://edgevc.com.cn/en/about",
+      "note": "Typical investment outside the specialist hard-tech exception",
+      "noteZh": "通常的投资金额，专项硬科技项目另计。",
+      "indicative": true
+    },
+    "source": "https://edgevc.com.cn/en/about",
+    "route": "https://edgevc.com.cn/en/about",
+    "access": "info",
+    "people": [
+      {
+        "name": "Hui Cao",
+        "role": "Founding Managing Partner",
+        "url": "https://edgevc.com.cn/en/about"
+      },
+      {
+        "name": "Brin Bi",
+        "role": "Managing Director",
+        "url": "https://edgevc.com.cn/en/about"
+      }
+    ],
+    "checked": "2026-12-25",
+    "partialStage": true
+  },
+  {
+    "id": "prd-angels",
+    "name": "PRD Angels",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "HK",
+      "CN",
+      "MO"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Hong Kong angel network seeking seed to pre-Series A companies with a prototype and a Greater Bay Area operating base.",
+    "constraint": "Prefers local operations, typically with Hong Kong or offshore incorporation and a total round of up to US$1 million.",
+    "focusZh": "香港天使投资网络，关注已有产品原型、在粤港澳大湾区运营的种子轮至 Pre-A 轮团队。",
+    "constraintZh": "偏好在当地运营、在香港或离岸地区注册的公司。整轮融资通常不超过 100 万美元。",
+    "check": {
+      "currency": "USD",
+      "min": 100000,
+      "max": 500000,
+      "url": "https://www.prdangels.com/apply",
+      "note": "Typical group investment per deal",
+      "noteZh": "天使投资群体对单个项目的典型合计金额。",
+      "indicative": true
+    },
+    "source": "https://www.prdangels.com/apply",
+    "route": "https://www.prdangels.com/apply",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "jimhang-capital",
+    "name": "Jimhang Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "HK",
+      "CN",
+      "MO"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Supports technology commercialization by seed founders and university spinouts with ties to Hong Kong and the Greater Bay Area.",
+    "constraint": "Explain the regional connection, product progress and funding need. Decks can be in English or Chinese.",
+    "focusZh": "支持与香港及粤港澳大湾区有联系的种子期创业者和高校衍生企业将技术推向市场。",
+    "constraintZh": "说明与大湾区的联系、产品进展和资金需求，可提交中文或英文融资材料。",
+    "check": null,
+    "source": "https://www.jimhang.com/en/angel-investment/",
+    "evidence": [
+      "https://www.jimhang.com/en/founders/"
+    ],
+    "route": "https://www.jimhang.com/en/founders/",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "alibaba-hk",
+    "name": "Alibaba Entrepreneurs Fund · AEF HK Fund",
+    "type": "corporate",
+    "markets": [],
+    "countries": [
+      "HK"
+    ],
+    "stages": [
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs startups across industries from seed through Series A and beyond, favoring potential collaboration with Alibaba.",
+    "constraint": "This fund targets Hong Kong founders or Hong Kong-based companies. Check the separate GBA fund for other locations.",
+    "focusZh": "跨行业投资种子轮、A 轮及后续阶段的初创企业，偏好可与阿里巴巴开展合作的项目。",
+    "constraintZh": "面向香港创业者创办或以香港为基地的企业。大湾区其他地区的团队可查看另设的大湾区基金。",
+    "check": null,
+    "source": "https://www.ent-fund.org/en/investment/hk",
+    "route": "https://www.ent-fund.org/en/investment/hk",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "alibaba-taiwan",
+    "name": "Alibaba Entrepreneurs Fund · Taiwan",
+    "type": "corporate",
+    "markets": [],
+    "countries": [
+      "TW"
+    ],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [],
+    "focus": "Targets growth companies with a validated business model, room to scale and a potential fit with Alibaba.",
+    "constraint": "Show a Taiwan connection through a majority of founders or business development or operations, plus potential Alibaba collaboration.",
+    "focusZh": "关注商业模式已获市场验证、有规模化潜力且可与阿里巴巴合作的成长型企业。",
+    "constraintZh": "多数创始人须与台湾有联系，或企业在台湾开展业务开发或运营。还需说明与阿里巴巴的潜在合作机会。",
+    "check": null,
+    "source": "https://www.ent-fund.org/en/investment/tw",
+    "evidence": [
+      "https://www.ent-fund.org/en/business-plan-tw/personal?region=tw"
+    ],
+    "route": "https://www.ent-fund.org/en/business-plan-tw/personal?region=tw",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "taipei-angels",
+    "name": "Taipei Angels",
+    "type": "network",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [
+      "health",
+      "climate",
+      "media",
+      "commerce",
+      "software",
+      "hardware"
+    ],
+    "focus": "Taiwanese angel group considering seed companies worldwide in biotech, clean technology, creative industries, mobile commerce, software and hardware.",
+    "constraint": "The group selects three teams for its monthly pitch meeting. Confirm the meeting format and working language.",
+    "focusZh": "台湾天使投资团体，面向全球种子期项目，关注生物科技、清洁技术、文创、移动商务、软件及硬件。",
+    "constraintZh": "每月筛选三支团队参加路演，提前确认会议形式和使用语言。",
+    "check": null,
+    "source": "https://www.taipeiangels.com/",
+    "route": "https://www.taipeiangels.com/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Ivy Jean",
+        "role": "Chair",
+        "url": "https://www.taipeiangels.com/team"
+      },
+      {
+        "name": "Chester Ho",
+        "role": "Founder and Honorary Chair",
+        "url": "https://www.taipeiangels.com/team"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "coral-capital",
+    "name": "Coral Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "JP"
+    ],
+    "stages": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Supports startups across industries from seed to Series D, including overseas companies pursuing opportunities in Japan.",
+    "constraint": "If incorporated outside Japan, explain the Japanese market opportunity and confirm that your legal structure is eligible.",
+    "focusZh": "支持从种子轮到 D 轮的各行业企业，也考虑面向日本市场的海外公司。",
+    "constraintZh": "如公司在日本以外注册，请说明日本市场机会，并确认注册架构是否符合要求。",
+    "check": {
+      "currency": "JPY",
+      "min": 50000000,
+      "max": 3000000000,
+      "url": "https://coralcap.co/",
+      "note": "Published investment range across stages",
+      "noteZh": "官网列出的跨轮次投资区间。"
+    },
+    "source": "https://coralcap.co/",
+    "evidence": [
+      "https://coralcap.co/contact/"
+    ],
+    "route": "https://coralcap.co/contact/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "James Riney",
+        "role": "Founding Partner and CEO",
+        "url": "https://coralcap.co/team/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "animal-spirits",
+    "name": "Animal Spirits",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "JP"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [
+      "general",
+      "ai",
+      "health",
+      "deeptech"
+    ],
+    "focus": "Backs seed startups tackling Japanese demographic and productivity challenges or commercializing technology developed in Japan.",
+    "constraint": "Overseas founders can apply. Explain the Japan connection and include a pitch deck link in the contact form.",
+    "focusZh": "关注应对日本人口和生产力挑战，或推动日本技术商业化的种子期企业。",
+    "constraintZh": "海外创始人也可申请。请说明与日本的关联，并在联系表中附上融资材料链接。",
+    "check": {
+      "currency": "JPY",
+      "min": 15000000,
+      "max": 500000000,
+      "url": "https://animalspirits.jp/en/",
+      "note": "Published per-round investment range",
+      "noteZh": "官网列出的每轮出资范围。"
+    },
+    "source": "https://animalspirits.jp/en/",
+    "evidence": [
+      "https://animalspirits.jp/en/contact/"
+    ],
+    "route": "https://animalspirits.jp/en/contact/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Yusuke Asakura",
+        "role": "Founding Partner",
+        "url": "https://animalspirits.jp/en/team/"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "nextblue",
+    "name": "NEXTBLUE",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [
+      "JP",
+      "US"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "health",
+      "software",
+      "fintech",
+      "education"
+    ],
+    "focus": "Invests across Japan, Europe and the US in health, work, education and financial services, including women’s wellbeing.",
+    "constraint": "Pre-seed support is described for Japan. Confirm the specific fund, geography and stage before pitching from overseas.",
+    "focusZh": "在日本、欧洲和美国投资健康、工作方式、教育和金融服务领域，也关注女性福祉。",
+    "constraintZh": "种子前轮支持主要针对日本创业团队。海外申请人应核实对应基金的地区与阶段要求。",
+    "check": null,
+    "source": "https://nextblue.com/en",
+    "route": "https://nextblue.com/en",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Kanako Inoue",
+        "role": "Partner",
+        "url": "https://nextblue.com/en"
+      },
+      {
+        "name": "Vincent Tan",
+        "role": "Partner",
+        "url": "https://nextblue.com/en"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "me-innovation-fund",
+    "name": "Mitsubishi Electric · ME Innovation Fund",
+    "type": "corporate",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "series-a",
+      "series-b"
+    ],
+    "sectors": [
+      "hardware",
+      "deeptech"
+    ],
+    "focus": "Seeks technology partners worldwide for industrial automation, semiconductor devices, energy systems and other Mitsubishi Electric businesses.",
+    "constraint": "Describe a specific collaboration with a Mitsubishi Electric business unit. The fund also considers pre-Series A opportunities.",
+    "focusZh": "在全球寻找与三菱电机开展技术合作的企业，覆盖工业自动化、半导体器件及能源系统等领域。",
+    "constraintZh": "请说明可与三菱电机具体业务部门开展的合作。该基金也考虑 Pre-A 轮项目。",
+    "check": null,
+    "source": "https://www.mitsubishielectric.com/cvc/index.html",
+    "route": "https://www.mitsubishielectric.com/cvc/index.html",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Kazuhide Sugiyama",
+        "role": "Head of Open Innovation",
+        "url": "https://www.mitsubishielectric.com/cvc/index.html"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "kakao-ventures",
+    "name": "Kakao Ventures",
+    "type": "vc",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed"
+    ],
+    "sectors": [
+      "deeptech",
+      "software",
+      "health",
+      "media",
+      "consumer"
+    ],
+    "focus": "Backs founders worldwide developing software, consumer services, deep technology, digital content and digital health solutions.",
+    "constraint": "Targets pre-product through pre-Series A teams. Show why the founding team has a distinctive ability to solve this problem.",
+    "focusZh": "在全球投资软件、消费服务、前沿科技、数字内容及数字医疗领域的创业团队。",
+    "constraintZh": "关注产品推出前至 Pre-A 轮的团队。说明创始团队在解决目标问题上具备的独特优势。",
+    "check": null,
+    "source": "https://www.kakao.vc/en/contact",
+    "route": "https://www.kakao.vc/en/contact",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Ki-Jun Kim",
+        "role": "CEO and Partner",
+        "url": "https://www.kakao.vc/en/team"
+      },
+      {
+        "name": "Chi-Won Kim",
+        "role": "Vice President and Partner",
+        "url": "https://www.kakao.vc/en/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "partialStage": true
+  },
+  {
+    "id": "sopoong-ventures",
+    "name": "Sopoong Ventures",
+    "type": "impact",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "stages": [
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "climate",
+      "food",
+      "software",
+      "ai",
+      "deeptech"
+    ],
+    "focus": "Backs climate solutions and enterprise technologies that address social problems in Korea, Southeast Asia and the United States.",
+    "constraint": "Show how growth improves a measurable social or environmental outcome. The investment mandate specifies seed through Series A.",
+    "focusZh": "面向韩国、东南亚和美国，投资应对社会问题的气候解决方案及企业技术。",
+    "constraintZh": "说明业务增长如何改善可衡量的社会或环境指标。投资阶段为种子轮至 A 轮。",
+    "check": null,
+    "source": "https://sopoong.net/about?lang=en-US",
+    "route": "https://sopoong.net/about?lang=en-US",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Max Han",
+        "role": "Managing Partner",
+        "url": "https://sopoong.net/team?lang=en-US"
+      },
+      {
+        "name": "Hakjong Lee",
+        "role": "Partner",
+        "url": "https://sopoong.net/team?lang=en-US"
+      }
+    ],
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "angelround-korea",
+    "name": "AngelRound",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "KR"
+    ],
+    "stages": [],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Organizes early co-investment rounds for founders with Korean entities or concrete plans to incorporate in Korea.",
+    "constraint": "Pre-incorporation applicants are eligible. Equity requires a corporation. The advertised KRW 100 million is shared among co-investors.",
+    "focusZh": "为已在韩国注册公司或有明确韩国注册计划的创业者组织早期联合投资。",
+    "constraintZh": "公司成立前即可申请，接受股权投资前须完成公司注册。公布的 1 亿韩元是多位投资者合计金额。",
+    "check": null,
+    "source": "https://angelround.co.kr/en",
+    "evidence": [
+      "https://angelround.co.kr/en/apply"
+    ],
+    "route": "https://angelround.co.kr/en/apply",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Jinju Jeon",
+        "role": "CEO, 1004 Partners (operator)",
+        "url": "https://angelround.co.kr/en/apply"
+      }
+    ],
+    "checked": "2026-12-25"
+  }
+]

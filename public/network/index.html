@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investor records · Pinebrief</title>
+<meta name="description" content="Look up investor names and registration numbers, inspect filings and directory sources, and save research leads on your device.">
+<meta name="theme-color" content="#f8faf7">
+<link rel="icon" href="/pine.svg">
+<link rel="canonical" href="https://pinebrief.boardx.us/network/">
+<link rel="stylesheet" href="/network.css">
+<script type="module" src="/network.mjs"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" id="brand" href="/"><img src="/pine.svg" alt="" width="28" height="32">Pinebrief</a>
+<nav><a id="home" href="/">Investor finder</a><a id="here" aria-current="page" href="/network/">Network</a><a id="report" href="/report/">Match report</a></nav>
+<button id="lang" type="button">中文</button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="over" id="over">Investor research</div>
+<h1 id="title">Investor records</h1>
+<p id="intro">Check the source behind a name. A record does not confirm that an investor accepts pitches or invests in your country.</p>
+</section>
+<p id="status" role="status">Loading records…</p>
+<noscript>Enable JavaScript to filter these records on your device.</noscript>
+<section id="workspace" hidden>
+<div class="tools">
+<div class="tabs"><button id="all" aria-pressed="true"></button><button id="saved" aria-pressed="false"></button></div>
+<button id="export" disabled></button>
+</div>
+<div id="filters">
+<label class="query"><span id="ql"></span><input type="search" id="q" maxlength="160" autocomplete="off" spellcheck="false"></label>
+<label><span id="cl"></span><select id="country"></select></label>
+<label><span id="kl"></span><select id="kind"></select></label>
+<label><span id="tl"></span><select id="tier"></select></label>
+<label><span id="al"></span><select id="authority"></select></label>
+</div>
+<div class="summary"><span id="count" aria-live="polite"></span><button id="reset"></button></div>
+<p class="note" id="hint"></p>
+<div id="list"></div>
+<div class="pages"><button id="prev"></button><span id="page"></span><button id="next"></button></div>
+</section>
+<footer>
+<p id="limits"></p>
+<p id="credit" hidden></p>
+<p id="ukCredit" hidden>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener noreferrer">Open Government Licence v3.0</a>.</p>
+<p id="auCredit" hidden>© Commonwealth of Australia 2020 · <a href="https://creativecommons.org/licenses/by/3.0/au/" target="_blank" rel="noopener noreferrer">CC BY 3.0 AU</a> · Filtered and adapted by Pinebrief.</p>
+<a href="/network-sources/" id="sources">Sources and usage</a>
+</footer>
+</main>
+</body>
+</html>

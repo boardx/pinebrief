@@ -1,0 +1,74 @@
+:root{--pine:#104e42;--line:#d7e3dc;--muted:#52685f;--serif:Georgia,'Times New Roman',serif;font:15px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#192f2a;background:#f8faf7}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,p,h1,h2{margin:0}
+a,button{color:var(--pine);cursor:pointer;font-weight:570}
+a{text-decoration:none;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit;font-size:14px;border-radius:9px;padding:9px 13px;border:1px solid var(--line);background:white}
+button{font-weight:570}
+button:hover:not(:disabled){background:#e4efe7}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #cd8430;outline-offset:3px}
+.wrap{width:min(1216px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.top,.brand,nav,.tools,.summary,.pages,.tabs,.identity,.links,.facts{display:flex;align-items:center;gap:13px}
+.top{min-height:76px;gap:54px}
+.brand{font:600 30px/1 var(--serif);letter-spacing:-1.2px;gap:9px;color:#0c443a}
+nav{gap:30px;align-self:stretch}
+nav a{display:flex;align-items:center;color:var(--muted);height:100%;font-size:14px}
+nav [aria-current]{color:var(--pine);box-shadow:inset 0 -3px var(--pine)}
+#lang{margin-left:auto;padding:6px 13px}
+.hero{margin:30px 0;padding:30px 36% 30px 34px;background:linear-gradient(95deg,#edf4e9 48%,#edf4e900 75%),url(/atlas.svg) right center/46% auto no-repeat,#e4efe5;border:1px solid var(--line);border-radius:18px}
+.over{font-size:11px;color:#366653;text-transform:uppercase;font-weight:700;letter-spacing:1.6px}
+h1{color:#0d4137;font:400 clamp(37px,4vw,55px)/1.14 var(--serif);letter-spacing:-.045em;margin:8px 0}
+:lang(zh) h1{font-size:clamp(29px,3.4vw,44px);font-weight:540;letter-spacing:0}
+.hero p{font-size:16px;max-width:620px;color:#405951}
+.tools,.summary{justify-content:space-between;flex-wrap:wrap}
+.tabs{gap:4px;background:#e6efe8;border-radius:11px;padding:4px}
+.tabs button{border:0;background:transparent;padding:7px 14px}
+.tabs button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #15382a15}
+#filters{display:grid;grid-template-columns:1.7fr 1.1fr 1fr 1fr 1.1fr;gap:12px;margin:20px 0 14px}
+label,.summary,.facts,.links,footer,.note{font-size:13px;color:var(--muted)}
+label{display:block;min-width:0;font-weight:590}
+input,select{width:100%;margin-top:5px;min-height:44px;color:#192f2a;font-weight:400}
+#reset{background:none;padding:5px;border:none;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.note{margin:4px 0 16px}
+#list{border-radius:15px;overflow:hidden;background:white;border:1px solid var(--line)}
+article{display:grid;grid-template-columns:1fr 1.25fr auto;gap:26px;align-items:start;padding:22px 24px;overflow-wrap:anywhere}
+article+article{border-top:1px solid var(--line)}
+h2{font-size:17px;line-height:1.32;font-weight:630;letter-spacing:-.016em}
+.facts,.identity,.links{flex-wrap:wrap;gap:6px 13px;margin-top:7px}
+.identity{font-size:13px;margin:0 0 7px;gap:6px 10px;color:var(--muted)}
+.tag{background:#e2f1e8;color:#1b5b46;font-size:12px;font-weight:600;border-radius:5px;padding:3px 8px}
+.classification{background:#edf0f7;color:#424f77}
+.directory{background:#fff0da;color:#824b17}
+.basis,.empty{color:#3d554c;font-size:14px}
+.empty{padding:38px 20px;text-align:center}
+.links a{text-decoration:underline}
+article button{min-width:88px}
+article button[aria-pressed=true],#export:not(:disabled){background:var(--pine);color:white}
+article button[aria-pressed=true]:hover{background:#15392e}
+.pages{justify-content:center;margin:22px 0;font-size:14px}
+footer{margin:28px 0 44px;padding-top:21px;border-top:1px solid var(--line)}
+footer p{margin-bottom:7px}
+@media(max-width:960px){
+ #filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .query{grid-column:1/-1}
+ .top{gap:18px}
+ nav{gap:16px}
+ .hero{padding-right:28%}
+ article{gap:15px;padding:19px}
+}
+@media(max-width:760px){
+ .top{flex-wrap:wrap;padding-top:15px;gap:8px}
+ nav{order:3;width:100%;height:44px;justify-content:space-between;gap:7px}
+ nav a{font-size:13px}
+ .hero{margin:20px 0;padding:22px;background:#e8f2e7}
+ .hero p{font-size:14px}
+ #filters{grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0 9px}
+ .tabs button,#export{font-size:13px;padding:8px 10px}
+ article{grid-template-columns:minmax(0,1fr) auto;padding:17px;gap:12px}
+ article button{grid-column:2;grid-row:1;min-width:68px;padding:7px}
+ article .proof{grid-column:1/-1}
+}

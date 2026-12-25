@@ -1,0 +1,524 @@
+[
+  {
+    "id": "all-in-capital",
+    "name": "All In Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Leads first rounds for Indian startups and connects new teams with experienced founders.",
+    "constraint": "Confirm the cheque range before sizing a round. The homepage and application page publish different upper bounds.",
+    "check": null,
+    "source": "https://www.allincapital.vc/",
+    "route": "https://www.allincapital.vc/apply_now",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Kushal Bhagia",
+        "role": "Founding Partner",
+        "url": "https://www.allincapital.vc/"
+      },
+      {
+        "name": "Aditya Singh",
+        "role": "Founding Partner",
+        "url": "https://www.allincapital.vc/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为印度初创企业领投首轮融资，并引荐有经验的创业者。",
+    "constraintZh": "官网和申请页公布的投资上限不一致，规划融资规模前请先确认。"
+  },
+  {
+    "id": "ideaspring-capital",
+    "name": "Ideaspring Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [],
+    "sectors": [
+      "deeptech",
+      "ai",
+      "software",
+      "health",
+      "hardware",
+      "climate"
+    ],
+    "focus": "Backs enterprise technology built in India for global markets, including semiconductors, cybersecurity, biotech and AI.",
+    "constraint": "The investment criteria specify under $1 million in revenue. Describe your product innovation and international customers.",
+    "check": null,
+    "source": "https://www.ideaspringcap.com/our-approach",
+    "route": "https://www.ideaspringcap.com/",
+    "access": "contact",
+    "people": [],
+    "evidence": [
+      "https://www.ideaspringcap.com/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资在印度研发、面向全球企业客户的技术产品，涵盖半导体、网络安全、生物技术和人工智能。",
+    "constraintZh": "要求企业收入低于 100 万美元。请说明产品创新和海外客户情况。"
+  },
+  {
+    "id": "100x-vc",
+    "name": "100X.VC",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [],
+    "sectors": [],
+    "focus": "Invests in ambitious early companies led by Indian founders using India SAFE Notes.",
+    "constraint": "Review the India SAFE Note structure and check whether the firm is taking new proposals.",
+    "check": null,
+    "source": "https://www.100x.vc/about",
+    "route": "https://www.100x.vc/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Sanjay Mehta",
+        "role": "Founder & Partner",
+        "url": "https://www.100x.vc/team"
+      },
+      {
+        "name": "Ninad Karpe",
+        "role": "Founder & Partner",
+        "url": "https://www.100x.vc/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "通过印度版 SAFE 协议投资印度创始人创办的早期企业。",
+    "constraintZh": "先了解印度版 SAFE 协议的条款，并确认机构是否仍在受理新项目。"
+  },
+  {
+    "id": "indus-valley-capital",
+    "name": "Indus Valley Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "PK"
+    ],
+    "stages": [],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs Pakistani entrepreneurs across industries and often supplies their first outside capital.",
+    "constraint": "The listed office hours offer advice to Pakistani startups. Confirm a separate funding review process.",
+    "check": null,
+    "source": "https://www.indus.vc/",
+    "route": "https://www.indus.vc/office-hours",
+    "access": "info",
+    "people": [
+      {
+        "name": "Aatif Awan",
+        "role": "Founder",
+        "url": "https://www.indus.vc/office-hours"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "支持各行业的巴基斯坦创业者，常为企业提供首笔外部资金。",
+    "constraintZh": "官网的一对一咨询为巴基斯坦初创企业提供建议，融资审核流程需另行确认。"
+  },
+  {
+    "id": "fatima-gobi-ventures",
+    "name": "Fatima Gobi Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "PK"
+    ],
+    "stages": [],
+    "sectors": [
+      "logistics",
+      "consumer",
+      "commerce",
+      "fintech",
+      "education",
+      "health"
+    ],
+    "focus": "Backs Pakistani founders modernizing traditional industries or expanding access to finance, education and healthcare.",
+    "constraint": "Explain the problem in Pakistan before describing expansion to other markets. The site provides a general contact form.",
+    "check": null,
+    "source": "https://fatimagobi.vc/about/",
+    "route": "https://fatimagobi.vc/contact/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Ali Mukhtar",
+        "role": "General Partner",
+        "url": "https://fatimagobi.vc/person/ali-mukhtar/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资运用技术改造传统行业，或扩大金融、教育和医疗服务覆盖面的巴基斯坦初创企业。",
+    "constraintZh": "先阐明巴基斯坦市场的实际痛点，再说明海外扩张计划。官网提供通用联系表单。"
+  },
+  {
+    "id": "innoven-capital",
+    "name": "InnoVen Capital",
+    "type": "debt",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "IN",
+      "CN"
+    ],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [],
+    "focus": "Provides debt to venture-backed technology companies growing in India, China and Southeast Asia.",
+    "constraint": "Identify your existing venture investors and show how the business will service debt. Confirm regional lending terms.",
+    "check": null,
+    "source": "https://www.innovencapital.com/",
+    "route": "https://www.innovencapital.com/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Ashish Sharma",
+        "role": "Managing Partner, India",
+        "url": "https://www.innovencapital.com/"
+      },
+      {
+        "name": "Ben Cheah",
+        "role": "Partner, Southeast Asia",
+        "url": "https://www.innovencapital.com/"
+      },
+      {
+        "name": "Yingxue Cao",
+        "role": "Managing Partner, China",
+        "url": "https://www.innovencapital.com/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为已获风险投资、正在印度、中国或东南亚扩张的科技公司提供债务融资。",
+    "constraintZh": "列出现有风险投资方和偿债计划，并确认当地的贷款条件。"
+  },
+  {
+    "id": "astana-hub-ventures",
+    "name": "Astana Hub Ventures",
+    "type": "vc",
+    "markets": [
+      "central-asia"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "ai",
+      "fintech",
+      "deeptech",
+      "education",
+      "software",
+      "health",
+      "commerce",
+      "web3",
+      "climate"
+    ],
+    "focus": "Backs technology teams from Central Asia building for international customers across business software, AI and other industries.",
+    "constraint": "Founder residency in Kazakhstan or elsewhere in Central Asia is an explicit criterion. Check this before applying.",
+    "check": null,
+    "source": "https://www.astanahub.vc/",
+    "route": "https://www.astanahub.vc/",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "支持中亚团队面向全球客户开发企业软件、人工智能等技术产品。",
+    "constraintZh": "明确要求创始人居住在哈萨克斯坦或其他中亚地区，申请前请核对居住条件。"
+  },
+  {
+    "id": "most-ventures",
+    "name": "MOST Ventures",
+    "type": "vc",
+    "markets": [
+      "central-asia"
+    ],
+    "countries": [],
+    "stages": [
+      "seed",
+      "series-a"
+    ],
+    "sectors": [],
+    "focus": "Supports founders from Central Eurasia who are expanding technology companies into international markets.",
+    "constraint": "Show your links to the region and evidence of international expansion. Confirm which investment vehicle is reviewing proposals.",
+    "check": null,
+    "source": "https://www.mostfund.vc/en",
+    "route": "https://www.mostfund.vc/en",
+    "access": "contact",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "帮助欧亚大陆中部地区的科技企业拓展国际市场。",
+    "constraintZh": "交割时须设立新加坡控股公司，并提供董事席位。不接受 SAFE 协议或可转换贷款。"
+  },
+  {
+    "id": "cocoon-capital",
+    "name": "Cocoon Capital",
+    "type": "vc",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "IN",
+      "AU",
+      "BD"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "deeptech",
+      "software"
+    ],
+    "focus": "Leads early equity rounds for deep technology and enterprise startups in Southeast Asia, India, Australia and Bangladesh.",
+    "constraint": "Requires a Singapore holding company at closing and a board seat. It excludes SAFEs and convertible loans.",
+    "check": {
+      "currency": "USD",
+      "min": 500000,
+      "max": 1500000,
+      "url": "https://cocooncap.com/",
+      "note": "Published lead investment range for pre-seed and seed companies.",
+      "noteZh": "面向种子前轮和种子轮的领投金额区间。"
+    },
+    "source": "https://cocooncap.com/",
+    "route": "https://cocooncap.com/apply_to_us/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Michael Blakey",
+        "role": "Managing Partner",
+        "url": "https://cocooncap.com/team/"
+      },
+      {
+        "name": "Sia Zong Xi",
+        "role": "Partner",
+        "url": "https://cocooncap.com/team/"
+      }
+    ],
+    "evidence": [
+      "https://cocooncap.com/investment-thesis/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为东南亚、印度、澳大利亚和孟加拉国的深科技及企业技术公司领投早期股权融资。",
+    "constraintZh": "交割时须设立新加坡控股公司，并提供董事席位。不接受 SAFE 协议或可转债贷款。"
+  },
+  {
+    "id": "bansea",
+    "name": "Business Angel Network of Southeast Asia",
+    "type": "network",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [],
+    "stages": [
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Connects operating startups with angels in Southeast Asia, including remote teams with a credible regional entry plan.",
+    "constraint": "Excludes idea-stage ventures, traditional businesses, real estate and project finance. Show a working business model and governance.",
+    "check": null,
+    "source": "https://www.bansea.org/invest",
+    "route": "https://www.bansea.org/submit-your-startup",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "为已开展业务的企业对接东南亚天使投资人，也考虑有明确地区进入计划的境外团队。",
+    "constraintZh": "不接受创意阶段、传统业务、房地产或项目融资。需展示可行的商业模式和治理机制。"
+  },
+  {
+    "id": "monks-hill-capital",
+    "name": "Monk’s Hill Capital",
+    "type": "vc",
+    "markets": [
+      "southeast-asia"
+    ],
+    "countries": [],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "consumer",
+      "fintech"
+    ],
+    "focus": "Provides expansion equity to established consumer and financial technology companies in Southeast Asia.",
+    "constraint": "Show evidence of market leadership and how new capital would support expansion. Confirm current investment size directly.",
+    "check": null,
+    "source": "https://www.monkshill.com/",
+    "route": "https://www.monkshill.com/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Arun Pai",
+        "role": "Partner & Co-CEO",
+        "url": "https://www.monkshill.com/team"
+      },
+      {
+        "name": "Ali Darwish",
+        "role": "Partner & Co-CEO",
+        "url": "https://www.monkshill.com/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为东南亚已有市场基础的消费和金融科技企业提供扩张所需的股权资金。",
+    "constraintZh": "请提供市场领先地位的证据和扩张资金使用计划，并直接核实当前单笔投资额。"
+  },
+  {
+    "id": "iterative-sf-fellowship",
+    "name": "Iterative SF Fellowship",
+    "type": "accelerator",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "idea"
+    ],
+    "sectors": [],
+    "focus": "Supports full-time founders exploring new businesses worldwide, particularly those from Southeast Asia, during four weeks in San Francisco.",
+    "constraint": "March 2027 cohort deadline is January 11, 2027. Check cohort dates and US entry eligibility. Fellows cover flights, housing and living costs. The uncapped SAFE has a 20% discount.",
+    "check": {
+      "currency": "USD",
+      "min": 50000,
+      "max": 50000,
+      "url": "https://www.iterative.vc/sf-fellowship",
+      "note": "Fellowship investment via uncapped SAFE, subject to US entry requirements.",
+      "noteZh": "无估值上限的 SAFE 投资，另有美国入境条件。"
+    },
+    "source": "https://www.iterative.vc/sf-fellowship",
+    "route": "https://www.iterative.vc/sf-fellowship",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Brian Ma",
+        "role": "Co-founder & Managing Partner",
+        "url": "https://www.iterative.vc/sf-fellowship"
+      },
+      {
+        "name": "Hsu Ken Ooi",
+        "role": "Co-founder & Managing Partner",
+        "url": "https://www.iterative.vc/sf-fellowship"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "面向全球全职创业者，侧重东南亚团队，安排四周旧金山驻留以探索创业方向。",
+    "constraintZh": "2027 年 3 月批次的申请截止日为 2027 年 1 月 11 日。先核对项目日期及美国入境资格。交通、住宿和生活费用自理。采用无估值上限的 SAFE 协议，下一轮按八折转股。"
+  },
+  {
+    "id": "startmate",
+    "name": "Startmate Accelerator",
+    "type": "accelerator",
+    "markets": [],
+    "countries": [
+      "AU",
+      "NZ"
+    ],
+    "stages": [
+      "idea",
+      "pre-seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Supports founders tied to Australia or New Zealand across industries from initial ideas through early revenue.",
+    "constraint": "At least one founder must work full-time. First-time raises exchange 8% equity. Check prior-round terms and the next intake date.",
+    "check": {
+      "currency": "AUD",
+      "min": 120000,
+      "max": 120000,
+      "url": "https://www.startmate.com/accelerator",
+      "note": "Standard accelerator cheque. Qualifying previous rounds can change the valuation.",
+      "noteZh": "标准加速器投资额。符合条件的历史轮次可能改变估值。"
+    },
+    "source": "https://www.startmate.com/accelerator",
+    "route": "https://www.startmate.com/accelerator",
+    "access": "info",
+    "people": [],
+    "evidence": [
+      "https://www.startmate.com/faq",
+      "https://www.startmate.com/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "支持与澳大利亚或新西兰联系密切的各行业创业者，从构思阶段到开始获得收入均可。",
+    "constraintZh": "至少一位创始人须全职参与。首次融资须让出 8% 股权。请核对已有融资者的适用条款及下一期招募时间。"
+  },
+  {
+    "id": "melbourne-angels",
+    "name": "Melbourne Angels",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "AU"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Connects Australian technology founders with angel investors for priced seed rounds backed by working prototypes.",
+    "constraint": "Demonstrate defensible technology, market demand, a path to break-even and a credible acquisition scenario.",
+    "check": null,
+    "source": "https://melbourneangels.com/for-founders",
+    "route": "https://melbourneangels.com/for-founders",
+    "access": "apply",
+    "people": [],
+    "evidence": [
+      "https://melbourneangels.com/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为拥有可用原型的澳大利亚科技企业对接参与定价种子轮的天使投资人。",
+    "constraintZh": "需展示技术壁垒、市场需求、实现盈亏平衡的路径，以及潜在产业并购机会。"
+  },
+  {
+    "id": "icehouse-ventures",
+    "name": "Icehouse Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "NZ"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs New Zealand founders with deep industry knowledge and global ambitions from their first financing through later rounds.",
+    "constraint": "Explain the team’s connection to New Zealand and how the business can grow internationally.",
+    "check": null,
+    "source": "https://www.icehouseventures.co.nz/raising-capital",
+    "route": "https://www.icehouseventures.co.nz/raising-capital",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Jack McQuire",
+        "role": "Partner",
+        "url": "https://www.icehouseventures.co.nz/about"
+      },
+      {
+        "name": "Robbie Paul",
+        "role": "CEO",
+        "url": "https://www.icehouseventures.co.nz/about"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "从首轮至后续融资持续支持行业经验深厚、有意开拓全球市场的新西兰创始人。",
+    "constraintZh": "请阐明团队与新西兰的联系，以及企业如何在海外市场实现增长。"
+  }
+]

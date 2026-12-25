@@ -1,0 +1,482 @@
+[
+  {
+    "id": "launch-africa",
+    "name": "Launch Africa Ventures",
+    "type": "vc",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Backs startups tackling pressing African market problems across multiple sectors at seed and pre-Series A.",
+    "constraint": "Describe local demand and how the capital closes the gap before a Series A round.",
+    "check": null,
+    "source": "https://www.launchafrica.vc/",
+    "route": "https://www.launchafrica.vc/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Zachariah George",
+        "role": "Co-founder",
+        "url": "https://www.launchafrica.vc/"
+      },
+      {
+        "name": "Janade Du Plessis",
+        "role": "Co-founder",
+        "url": "https://www.launchafrica.vc/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资解决非洲市场迫切需求的种子轮及 Pre-A 轮企业，覆盖多个行业。",
+    "constraintZh": "说明当地客户的需求，以及这笔资金如何帮助公司走到 A 轮。"
+  },
+  {
+    "id": "firstcheck-africa",
+    "name": "FirstCheck Africa",
+    "type": "vc",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Invests in female-led African startups addressing large markets at pre-seed and seed.",
+    "constraint": "At least one founder or co-founder must be a woman. Identify her role in the founding team.",
+    "check": null,
+    "source": "https://www.firstcheck.africa/",
+    "route": "https://www.firstcheck.africa/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Eloho Omame",
+        "role": "Co-founder and General Partner",
+        "url": "https://www.firstcheck.africa/"
+      },
+      {
+        "name": "Odunayo Eweniyi",
+        "role": "Co-founder and General Partner",
+        "url": "https://www.firstcheck.africa/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资由女性领导、瞄准大规模市场的非洲种子前轮和种子轮企业。",
+    "constraintZh": "至少一位创始人或联合创始人须为女性。申请时请说明她在创始团队中的职责。"
+  },
+  {
+    "id": "lagos-angel-network",
+    "name": "Lagos Angel Network",
+    "type": "network",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [],
+    "focus": "Connects early-stage African companies with individual angel investors through a shared screening process.",
+    "constraint": "Prepare a deck link and short biography. Each angel makes an individual decision.",
+    "check": null,
+    "source": "https://www.lagosangelnetwork.net/",
+    "route": "https://www.lagosangelnetwork.net/portfolio",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Tomi Davies",
+        "role": "Co-founder",
+        "url": "https://www.lagosangelnetwork.net/"
+      },
+      {
+        "name": "Adedotun Sulaiman",
+        "role": "Co-founder",
+        "url": "https://www.lagosangelnetwork.net/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "集中筛选非洲早期创业项目，帮助团队对接个人天使投资人。",
+    "constraintZh": "准备好融资演示文稿链接和个人简介。每位天使投资人独立决定是否投资。"
+  },
+  {
+    "id": "norrsken22",
+    "name": "Norrsken22",
+    "type": "vc",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [],
+    "focus": "Provides growth capital to technology businesses scaling across African markets and preparing for international expansion.",
+    "constraint": "Show traction beyond product validation and specify which markets the growth capital would unlock.",
+    "check": null,
+    "source": "https://www.norrsken22.com/",
+    "route": "https://www.norrsken22.com/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Natalie Kolbe",
+        "role": "Managing Partner",
+        "url": "https://www.norrsken22.com/"
+      },
+      {
+        "name": "Ngetha Waithaka",
+        "role": "General Partner",
+        "url": "https://www.norrsken22.com/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为正在非洲各地拓展业务、准备进军国际市场的科技企业提供成长资金。",
+    "constraintZh": "展示产品验证之后取得的业务进展，并说明这笔资金将帮助公司进入哪些市场。"
+  },
+  {
+    "id": "enza-capital",
+    "name": "Enza Capital",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "CI",
+      "EG",
+      "GH",
+      "KE",
+      "UG",
+      "MA",
+      "NG",
+      "RW",
+      "SN",
+      "ZA"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sectors": [
+      "fintech",
+      "ai",
+      "logistics",
+      "education",
+      "climate",
+      "health"
+    ],
+    "focus": "Backs technology companies digitizing essential services and industries across its African focus markets.",
+    "constraint": "At pre-seed it typically looks for repeat founders with a complete team. Its separate growth vehicle is for portfolio companies.",
+    "check": {
+      "currency": "USD",
+      "min": 250000,
+      "max": 5000000,
+      "url": "https://www.enza.capital/",
+      "note": "First investment. The typical range is USD 500,000 to 2 million.",
+      "noteZh": "首次出资。通常为 50 万至 200 万美元。"
+    },
+    "source": "https://www.enza.capital/",
+    "route": "https://www.enza.capital/",
+    "access": "info",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "投资在非洲重点市场推动基础服务和各行业数字化的科技企业。",
+    "constraintZh": "种子前轮通常偏好团队完整的连续创业者。旗下独立成长基金仅面向已投企业。"
+  },
+  {
+    "id": "waed-ventures",
+    "name": "Wa'ed Ventures",
+    "type": "corporate",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sectors": [
+      "deeptech",
+      "ai",
+      "fintech"
+    ],
+    "focus": "Aramco-backed investor in frontier technologies with a concrete route to commercialization and impact in Saudi Arabia.",
+    "constraint": "Seed through Series C. International companies need a credible Saudi localization plan aligned with national innovation priorities.",
+    "check": null,
+    "source": "https://www.waed.com/EN/contact.php",
+    "route": "https://www.waed.com/EN/contact.php",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Muhammad Zeeshan",
+        "role": "Chief Investment Officer",
+        "url": "https://www.waed.com/EN/team.php"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "由沙特阿美支持，投资有明确商业化路径、能为沙特带来实际效益的前沿科技企业。",
+    "constraintZh": "覆盖种子轮至 C 轮。海外公司须提供切实可行的沙特本地化方案，并符合当地重点创新方向。"
+  },
+  {
+    "id": "raed-ventures",
+    "name": "Raed Ventures",
+    "type": "vc",
+    "markets": [
+      "mena"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs early-stage businesses serving markets across the Middle East and North Africa.",
+    "constraint": "The application asks separately for headquarters and target markets. Explain which customers you reach in MENA.",
+    "check": null,
+    "source": "https://raed.vc/",
+    "route": "https://raed.vc/apply/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Omar Almajdouie",
+        "role": "Founding Partner",
+        "url": "https://raed.vc/"
+      },
+      {
+        "name": "Wael Nafee",
+        "role": "General Partner",
+        "url": "https://raed.vc/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "evidence": [
+      "https://raed.vc/about/"
+    ],
+    "focusZh": "投资面向中东和北非市场的早期创业企业。",
+    "constraintZh": "申请表分别询问总部所在地和目标市场。请说明你在中东和北非服务哪些客户。"
+  },
+  {
+    "id": "plus-vc",
+    "name": "Plus VC",
+    "type": "vc",
+    "markets": [
+      "mena"
+    ],
+    "countries": [],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [],
+    "focus": "Makes initial seed investments in technology and technology-enabled companies targeting the Middle East and North Africa.",
+    "constraint": "Use its official funding form only. Series A follow-ons are reserved for selected existing portfolio companies.",
+    "check": null,
+    "source": "https://plus.vc/about",
+    "route": "https://plus.vc/apply-now",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "在种子轮首次投资面向中东和北非的科技企业，以及用技术推动业务的公司。",
+    "constraintZh": "只接受官网融资表单申请。A 轮追加投资仅面向部分已投企业。"
+  },
+  {
+    "id": "shorooq-bedaya",
+    "name": "Shorooq · Bedaya Funds",
+    "type": "vc",
+    "markets": [
+      "mena"
+    ],
+    "countries": [],
+    "stages": [
+      "idea",
+      "pre-seed"
+    ],
+    "sectors": [
+      "fintech",
+      "software",
+      "deeptech"
+    ],
+    "focus": "Targets regional founders building financial technology, software, platforms and frontier technologies from the earliest stages.",
+    "constraint": "This entry covers the regional venture strategy. Shorooq distinguishes its global frontier investments from these early rounds.",
+    "check": null,
+    "source": "https://www.shorooq.com/what-we-do/equity-venture-capital",
+    "route": "https://www.shorooq.com/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Mahmoud Adi",
+        "role": "Founding Partner",
+        "url": "https://www.shorooq.com/team"
+      },
+      {
+        "name": "Shane Shin",
+        "role": "Founding Partner",
+        "url": "https://www.shorooq.com/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "从创业初期支持中东和北非地区的金融科技、软件、平台及前沿技术团队。",
+    "constraintZh": "此处介绍的是区域早期投资策略。Shorooq 的全球前沿技术投资另有标准。"
+  },
+  {
+    "id": "saviu-ventures",
+    "name": "Saviu Ventures",
+    "type": "vc",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [],
+    "focus": "Invests in early African technology businesses, with particular emphasis on founders serving Francophone markets.",
+    "constraint": "Explain which operational bottleneck the team can help resolve and how your track record supports expansion.",
+    "check": null,
+    "source": "https://www.saviu.vc/about-us",
+    "route": "https://www.saviu.vc/contact",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Benoit Delestre",
+        "role": "Managing Partner",
+        "url": "https://www.saviu.vc/"
+      },
+      {
+        "name": "Samuel Touboul",
+        "role": "Managing Partner",
+        "url": "https://www.saviu.vc/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资非洲早期科技企业，尤其关注服务法语市场的创业团队。",
+    "constraintZh": "说明希望投资团队帮你解决哪些运营难题，以及过往业绩如何支持扩张计划。"
+  },
+  {
+    "id": "goodwell-growth",
+    "name": "Goodwell Investments · Growth Capital Fund",
+    "type": "impact",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "food",
+      "climate"
+    ],
+    "focus": "Provides non-dilutive growth funding for African agricultural value chains with climate benefits and measurable community impact.",
+    "constraint": "Applicants should have revenue, a diverse team with African founders or co-owners, and a five-year growth plan. Select the Growth Capital Fund form.",
+    "check": null,
+    "source": "https://goodwell.nl/apply/",
+    "route": "https://goodwell.nl/apply/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Wim van der Beek",
+        "role": "Founder and Managing Partner",
+        "url": "https://goodwell.nl/about-us-goodwell-investments/"
+      },
+      {
+        "name": "Els Boerhof",
+        "role": "Managing Partner",
+        "url": "https://goodwell.nl/about-us-goodwell-investments/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "为非洲农业产业链企业提供不稀释股权的成长资金，关注气候效益和可衡量的社区影响。",
+    "constraintZh": "企业应已有营收，团队背景多元，创始人或共同所有人中有非洲人士，并有五年增长计划。请选择 Growth Capital Fund 表单。"
+  },
+  {
+    "id": "rising-tide-africa",
+    "name": "Rising Tide Africa",
+    "type": "network",
+    "markets": [
+      "africa"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [],
+    "focus": "A pan-African network of women angel investors pooling capital and expertise through co-investment syndicates.",
+    "constraint": "The founder funding link leads to a general inquiry form. Confirm sector, stage and country fit before sending a deck.",
+    "check": null,
+    "source": "https://www.risingtideafrica.com/",
+    "route": "https://www.risingtideafrica.com/contact-us/",
+    "access": "contact",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "由女性天使投资人组成的泛非网络，通过联合投资汇集资金与专业经验。",
+    "constraintZh": "融资入口指向通用咨询表单。发送融资材料前，先确认行业、阶段和国家是否符合要求。"
+  },
+  {
+    "id": "212founders-expansion",
+    "name": "212 Founders · Expansion",
+    "type": "accelerator",
+    "markets": [],
+    "countries": [
+      "MA"
+    ],
+    "stages": [
+      "seed",
+      "series-a"
+    ],
+    "sectors": [],
+    "focus": "CDG Invest program for validated Moroccan technology companies raising late seed or Series A capital to expand internationally.",
+    "constraint": "Must be founded in Morocco or by Moroccans and plan expansion into Europe, MENA or Africa. Check intake dates for the expansion track.",
+    "check": {
+      "currency": "MAD",
+      "min": null,
+      "max": 13000000,
+      "url": "https://www.212founders.co/",
+      "note": "Maximum equity co-investment for the Moroccan expansion track.",
+      "noteZh": "摩洛哥扩张通道的股权联合投资上限。"
+    },
+    "source": "https://www.212founders.co/",
+    "route": "https://www.212founders.co/",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Amine Boukouss",
+        "role": "Investment Director",
+        "url": "https://www.212founders.co/"
+      },
+      {
+        "name": "Nawfal Fassi-Fihri",
+        "role": "Program Director",
+        "url": "https://www.212founders.co/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "CDG Invest 旗下项目，支持已完成市场验证的摩洛哥科技企业通过种子后期或 A 轮融资开拓海外市场。",
+    "constraintZh": "企业须在摩洛哥创立或由摩洛哥人创立，并计划拓展欧洲、中东和北非或非洲其他市场。请核对扩张项目的申请时间。"
+  },
+  {
+    "id": "azur-innovation",
+    "name": "Azur Innovation Management",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "MA"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [
+      "software",
+      "ai",
+      "fintech",
+      "health",
+      "climate"
+    ],
+    "focus": "Targets Moroccan seed companies in software, artificial intelligence, finance, healthcare, green technology and other sectors.",
+    "constraint": "Explain the Moroccan market connection and confirm the current pitch process through general inquiries.",
+    "check": null,
+    "source": "https://www.azurinnov.com/",
+    "route": "https://www.azurinnov.com/contact-us/",
+    "access": "contact",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "投资摩洛哥种子轮企业，关注软件、人工智能、金融、医疗和绿色科技等行业。",
+    "constraintZh": "说明业务与摩洛哥市场的联系，并通过官网咨询渠道确认当前的项目提交方式。"
+  }
+]

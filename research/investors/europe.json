@@ -1,0 +1,573 @@
+[
+  {
+    "id": "playfair",
+    "name": "Playfair",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs technology companies across the UK and Europe before their first institutional funding round.",
+    "constraint": "Prior fundraising above £1m falls outside its stated pre-seed mandate. It co-invests with other backers.",
+    "check": {
+      "currency": "GBP",
+      "min": 100000,
+      "max": 1500000,
+      "url": "https://www.playfair.vc/thesis.php",
+      "note": "Pre-seed cheque range",
+      "noteZh": "种子前轮出资范围。"
+    },
+    "source": "https://www.playfair.vc/thesis.php",
+    "route": "https://www.playfair.vc/pitch-us.php",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Chris Smith",
+        "role": "Managing Partner",
+        "url": "https://www.playfair.vc/team.php"
+      },
+      {
+        "name": "Henrik Wetter Sanchez",
+        "role": "General Partner",
+        "url": "https://www.playfair.vc/team.php"
+      }
+    ],
+    "evidence": [
+      "https://www.playfair.vc/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资英国及欧洲其他地区尚未完成首轮机构融资的科技公司。",
+    "constraintZh": "此前融资超过 100 万英镑就不符合其种子前轮标准。该基金会与其他投资者共同出资。"
+  },
+  {
+    "id": "cambridge-angels",
+    "name": "Cambridge Angels",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "GB"
+    ],
+    "stages": [],
+    "sectors": [
+      "deeptech",
+      "health"
+    ],
+    "focus": "Typically considers a first equity round for UK science, engineering and healthcare technology businesses selling to other businesses.",
+    "constraint": "UK registration and operations matter. Show proprietary technology and a £100m or larger target market. Use the application form.",
+    "check": null,
+    "source": "https://www.cambridgeangels.com/entrepreneurs",
+    "route": "https://www.cambridgeangels.com/apply-to-cambridge-angels",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "通常参与英国科研、工程及医疗科技企业的首轮股权融资，侧重企业客户市场。",
+    "constraintZh": "公司须在英国注册并运营。请说明专有技术优势，并证明目标市场规模至少为 1 亿英镑。通过官网表格申请。"
+  },
+  {
+    "id": "angel-academe",
+    "name": "Angel Academe",
+    "type": "network",
+    "markets": [],
+    "countries": [
+      "GB"
+    ],
+    "stages": [],
+    "sectors": [
+      "software",
+      "fintech",
+      "health",
+      "education",
+      "climate"
+    ],
+    "focus": "Connects UK technology teams with women founders to angel investors, prioritising working products and demonstrated traction.",
+    "constraint": "A woman founder must hold at least 20% of pre-dilution founder equity and lead fundraising. Requires a priced, SEIS/EIS-eligible round. A 5% success fee applies to introduced capital.",
+    "check": {
+      "currency": "GBP",
+      "min": 10000,
+      "max": null,
+      "url": "https://www.angelacademe.com/founders",
+      "note": "Minimum angel ticket. Check the separate requirements for the whole round.",
+      "noteZh": "天使个人起投金额。另查整轮募资要求。"
+    },
+    "source": "https://www.angelacademe.com/founders",
+    "route": "https://www.angelacademe.com/founders",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "为有女性创始人的英国科技团队对接天使投资人，优先考虑已有可用产品且市场表现得到验证的项目。",
+    "constraintZh": "女性创始人须主导融资，并在稀释前持有创始团队股权的至少 20%。本轮须明确估值且符合 SEIS 或 EIS 条件。通过该网络引入的投资收取 5% 成功费。"
+  },
+  {
+    "id": "inventure",
+    "name": "Inventure",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "DK",
+      "EE",
+      "FI",
+      "IS",
+      "LT",
+      "LV",
+      "NO",
+      "SE"
+    ],
+    "stages": [
+      "seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Backs seed founders with Nordic or Baltic roots across software, consumer products, health and deep technology.",
+    "constraint": "Explain your Nordic or Baltic connection. Its preferred investment is €1m–€3m within a wider range.",
+    "check": {
+      "currency": "EUR",
+      "min": 300000,
+      "max": 5000000,
+      "url": "https://www.inventure.vc/about",
+      "note": "Published ticket range",
+      "noteZh": "官网披露的单笔区间。"
+    },
+    "source": "https://www.inventure.vc/about",
+    "route": "https://www.inventure.vc/contact",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Linus Dahg",
+        "role": "Managing Partner",
+        "url": "https://www.inventure.vc/team"
+      },
+      {
+        "name": "Lauri Kokkila",
+        "role": "Partner",
+        "url": "https://www.inventure.vc/team"
+      }
+    ],
+    "evidence": [
+      "https://www.inventure.vc/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资有北欧或波罗的海地区背景的种子轮创业团队，覆盖软件、消费品、医疗健康和硬科技。",
+    "constraintZh": "请说明团队与北欧或波罗的海地区的联系。单笔投资以 100 万至 300 万欧元为主，也会考虑其他金额。"
+  },
+  {
+    "id": "credo-ventures",
+    "name": "Credo Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "BG",
+      "CZ",
+      "EE",
+      "HR",
+      "HU",
+      "LT",
+      "LV",
+      "PL",
+      "RO",
+      "SI",
+      "SK",
+      "UA"
+    ],
+    "stages": [
+      "pre-seed"
+    ],
+    "sectors": [
+      "general"
+    ],
+    "focus": "Leads first rounds for technical founders from Central and Eastern Europe, including those building companies abroad.",
+    "constraint": "Show your ties to the region and a path to international markets. Country filters capture only part of its diaspora mandate.",
+    "check": {
+      "currency": "USD",
+      "min": 1000000,
+      "max": 5000000,
+      "url": "https://www.credoventures.com/",
+      "note": "Published cheque range",
+      "noteZh": "官网披露的单笔区间。"
+    },
+    "source": "https://www.credoventures.com/",
+    "route": "https://www.credoventures.com/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Ondrej Bartos",
+        "role": "Founding Partner",
+        "url": "https://www.credoventures.com/team"
+      },
+      {
+        "name": "Maciej Gnutek",
+        "role": "General Partner",
+        "url": "https://www.credoventures.com/team"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "领投中东欧技术型创始人的首轮融资，也关注在海外创业的中东欧团队。",
+    "constraintZh": "请说明与中东欧的联系及拓展国际市场的计划。按国家筛选可能遗漏部分符合条件的海外团队。"
+  },
+  {
+    "id": "smok-ventures",
+    "name": "SMOK Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "BG",
+      "CZ",
+      "EE",
+      "HR",
+      "HU",
+      "LT",
+      "LV",
+      "PL",
+      "RO",
+      "SI",
+      "SK",
+      "UA"
+    ],
+    "stages": [],
+    "sectors": [
+      "ai",
+      "software"
+    ],
+    "focus": "Targets early companies working on developer tools and artificial intelligence in Central and Eastern Europe and its diaspora.",
+    "constraint": "Explain the founding team’s regional ties and how the software can compete internationally. Confirm the specific round with the team.",
+    "check": {
+      "currency": "EUR",
+      "min": 100000,
+      "max": 1000000,
+      "url": "https://www.smok.vc/",
+      "note": "Early-stage investment range",
+      "noteZh": "早期投资金额范围。"
+    },
+    "source": "https://www.smok.vc/",
+    "route": "https://www.smok.vc/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Borys Musielak",
+        "role": "Managing Partner",
+        "url": "https://www.smok.vc/"
+      },
+      {
+        "name": "Paul Bragiel",
+        "role": "Managing Partner",
+        "url": "https://www.smok.vc/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "关注中东欧本地及海外中东欧团队创办的早期公司，重点投资开发者工具和人工智能。",
+    "constraintZh": "请说明创始团队与中东欧的联系，以及软件产品在国际市场的竞争优势。具体融资轮次需向基金核实。"
+  },
+  {
+    "id": "point-nine",
+    "name": "Point Nine",
+    "type": "vc",
+    "markets": [
+      "global"
+    ],
+    "countries": [],
+    "stages": [],
+    "sectors": [
+      "ai"
+    ],
+    "focus": "Invests worldwide in young AI companies building for digital products, physical systems and biological applications.",
+    "constraint": "Published investment per company is $1M–$10M. Confirm the initial check and stage separately. Explain how AI drives the product.",
+    "check": null,
+    "source": "https://www.pointnine.com/",
+    "route": "https://www.pointnine.com/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Christoph Janz",
+        "role": "Partner",
+        "url": "https://www.pointnine.com/"
+      },
+      {
+        "name": "Pawel Chudzinski",
+        "role": "Partner",
+        "url": "https://www.pointnine.com/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "面向全球早期 AI 企业，关注数字产品、实体系统及生物领域的应用。",
+    "constraintZh": "官网列出每家公司 100 万至 1,000 万美元投资额。需另查首笔金额与阶段，并说明 AI 在产品中的核心作用。"
+  },
+  {
+    "id": "norrsken-vc",
+    "name": "Norrsken VC",
+    "type": "impact",
+    "markets": [
+      "europe"
+    ],
+    "countries": [],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "climate",
+      "health",
+      "deeptech"
+    ],
+    "focus": "Backs technology addressing energy, industrial and healthcare challenges, with a European focus and both early and growth investments.",
+    "constraint": "Demonstrate how your technology improves the economics of a measurable social or environmental outcome. Confirm the specific early round directly.",
+    "check": {
+      "currency": "EUR",
+      "min": 1000000,
+      "max": 10000000,
+      "url": "https://www.norrsken.vc/",
+      "note": "Across early and growth investments",
+      "noteZh": "涵盖早期和成长投资。"
+    },
+    "source": "https://www.norrsken.vc/",
+    "route": "https://www.norrsken.vc/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Agate Freimane",
+        "role": "Founding General Partner",
+        "url": "https://www.norrsken.vc/about"
+      },
+      {
+        "name": "Tove Larsson",
+        "role": "Founding General Partner",
+        "url": "https://www.norrsken.vc/about"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "主要投资欧洲能源、工业和医疗领域的科技公司，覆盖早期及成长期。",
+    "constraintZh": "请量化项目的社会或环境效益，并说明技术如何提高成本效益。具体参与哪些早期轮次需向基金核实。",
+    "partialStage": true
+  },
+  {
+    "id": "eib-venture-debt",
+    "name": "European Investment Bank Venture Debt",
+    "type": "debt",
+    "markets": [],
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "FR",
+      "DE",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "LV",
+      "LT",
+      "LU",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SK",
+      "SI",
+      "ES",
+      "SE"
+    ],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "deeptech",
+      "hardware",
+      "ai",
+      "climate",
+      "health"
+    ],
+    "focus": "Offers long-term venture loans to growing innovative SMEs and mid-caps with research and development projects in the EU.",
+    "constraint": "Professional equity backing is required. Projects should usually be commercial. EU project location matters and the loan carries repayment obligations.",
+    "check": {
+      "currency": "EUR",
+      "min": 10000000,
+      "max": 50000000,
+      "url": "https://www.eib.org/en/products/equity/venture-debt/index.htm",
+      "note": "Typical loan range. Companies valued above €500m may qualify for more.",
+      "noteZh": "常见贷款额度。估值高于 5 亿欧元的企业可能获得更高额度。",
+      "indicative": true
+    },
+    "source": "https://www.eib.org/en/products/equity/venture-debt/index.htm",
+    "route": "https://www.eib.org/en/products/equity/venture-debt/index.htm",
+    "access": "apply",
+    "people": [],
+    "checked": "2026-12-25",
+    "focusZh": "为在欧盟开展研发的成长型创新企业提供长期风险贷款，覆盖中小企业及中型企业（mid-caps）。",
+    "constraintZh": "企业须已获得专业投资者的股权投资。研发项目须位于欧盟境内，通常应已进入商业化阶段。贷款须偿还。"
+  },
+  {
+    "id": "htgf",
+    "name": "High-Tech Gründerfonds",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "DE"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "sectors": [
+      "software",
+      "deeptech",
+      "climate",
+      "health"
+    ],
+    "focus": "Invests in young companies developing digital, industrial, climate, deep tech or life sciences products with German operations.",
+    "constraint": "The early-stage company must be at most three years old and have German headquarters or an operating base in Germany.",
+    "check": null,
+    "source": "https://www.htgf.de/en/venture-capital-investor-2/",
+    "route": "https://www.htgf.de/en/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Romy Schnelle",
+        "role": "Managing Director",
+        "url": "https://www.htgf.de/en/our-team/"
+      }
+    ],
+    "evidence": [
+      "https://www.htgf.de/"
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "关注在德国开展业务的初创公司，领域包括数字科技、工业、气候科技、硬科技和生命科学。",
+    "constraintZh": "申请早期投资的公司成立时间不得超过三年，并须在德国设有总部或运营基地。"
+  },
+  {
+    "id": "earlybird",
+    "name": "Earlybird",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "fintech",
+      "deeptech"
+    ],
+    "focus": "Funds emerging technology businesses across Europe from pre-seed through Series A, spanning fintech and scientific engineering.",
+    "constraint": "Explain your technical advantage and which milestone the first cheque would unlock. Verify the appropriate sector team.",
+    "check": {
+      "currency": "EUR",
+      "min": null,
+      "max": 12000000,
+      "url": "https://earlybird.com/",
+      "note": "Upper limit for first investment",
+      "noteZh": "首次出资上限。"
+    },
+    "source": "https://earlybird.com/",
+    "route": "https://earlybird.com/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Andre Retterath",
+        "role": "General Partner",
+        "url": "https://earlybird.com/about-us"
+      },
+      {
+        "name": "Hendrik Brandis",
+        "role": "Co-Founder and General Partner",
+        "url": "https://earlybird.com/about-us"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资欧洲种子前轮至 A 轮的新兴科技企业，领域涵盖金融科技及前沿科学与工程。",
+    "constraintZh": "请说明技术优势及首笔资金将推动实现的具体目标，并核实负责该领域的投资团队。"
+  },
+  {
+    "id": "highland-europe",
+    "name": "Highland Europe",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "consumer",
+      "software"
+    ],
+    "focus": "Invests growth capital in product-led software and consumer technology companies in Europe and Israel.",
+    "constraint": "Show organic growth, unit economics and proven demand. The €20m–€80m target refers to the fundraising round.",
+    "check": null,
+    "source": "https://www.highlandeurope.com/",
+    "route": "https://www.highlandeurope.com/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Irena Goldenberg",
+        "role": "Partner",
+        "url": "https://www.highlandeurope.com/team/"
+      },
+      {
+        "name": "Fergal Mullen",
+        "role": "Partner",
+        "url": "https://www.highlandeurope.com/team/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "向欧洲及以色列由产品驱动增长的软件及消费科技公司提供成长资本。",
+    "constraintZh": "请展示自然增长、单位经济效益及市场需求的证据。2,000 万至 8,000 万欧元指整轮融资规模。"
+  },
+  {
+    "id": "verdane",
+    "name": "Verdane",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [
+      "climate",
+      "consumer",
+      "software"
+    ],
+    "focus": "Partners with established European businesses pursuing international growth through digital products, cleaner energy and more efficient resource use.",
+    "constraint": "Explain how the business fits the digitalisation or decarbonisation theme and demonstrate a credible plan for international expansion.",
+    "check": {
+      "currency": "EUR",
+      "min": 20000000,
+      "max": 150000000,
+      "url": "https://verdane.com/",
+      "note": "Indicative equity ticket. Larger investments are possible.",
+      "noteZh": "股权出资参考区间，存在更大额度的个案。",
+      "indicative": true
+    },
+    "source": "https://verdane.com/",
+    "route": "https://verdane.com/",
+    "access": "info",
+    "people": [
+      {
+        "name": "Bjarne Kveim Lie",
+        "role": "Managing Partner",
+        "url": "https://verdane.com/"
+      }
+    ],
+    "checked": "2026-12-25",
+    "focusZh": "投资已有一定规模的欧洲企业，支持其通过数字产品、清洁能源和提高资源利用效率拓展国际市场。",
+    "constraintZh": "请说明业务如何契合数字化或减碳方向，并提供切实可行的国际扩张计划。"
+  }
+]

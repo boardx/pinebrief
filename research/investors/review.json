@@ -1,0 +1,288 @@
+[
+  {
+    "id": "balderton-capital",
+    "name": "Balderton Capital",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [],
+    "stages": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sectors": [],
+    "focus": "Backs European technology founders from seed through IPO, supporting international expansion through its early-stage and growth funds.",
+    "focusZh": "通过早期和成长基金支持欧洲科技创业者，从种子轮一路覆盖到上市，并帮助拓展国际市场。",
+    "constraint": "The contact page handles general enquiries. Balderton says it never uses messaging apps for investment discussions.",
+    "constraintZh": "联系页用于一般咨询。Balderton 声明不会通过即时通讯软件讨论投资。",
+    "source": "https://www.balderton.com/about-balderton/",
+    "route": "https://www.balderton.com/contact/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Bernard Liautaud",
+        "role": "Managing Partner",
+        "url": "https://www.balderton.com/team/"
+      },
+      {
+        "name": "Rob Moffat",
+        "role": "Partner",
+        "url": "https://www.balderton.com/team/"
+      }
+    ],
+    "check": null,
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "index-ventures",
+    "name": "Index Ventures",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [
+      "US",
+      "IL"
+    ],
+    "stages": [
+      "seed",
+      "growth"
+    ],
+    "partialStage": true,
+    "sectors": [
+      "ai",
+      "software"
+    ],
+    "focus": "Invests from seed through growth across the time zones between Tel Aviv and San Francisco, including AI and vertical software.",
+    "focusZh": "从种子轮到成长期，投资范围横跨特拉维夫至旧金山的多个时区，方向包括人工智能和垂直行业软件。",
+    "constraint": "The published time zone range also spans Europe. Verify your specific market and partner fit before using the office directory.",
+    "constraintZh": "官网所述时区范围也覆盖欧洲。使用办公室名录前，请核实目标市场和合伙人的具体投资方向。",
+    "source": "https://www.indexventures.com/perspectives/30-years-in-perfecting-our-craft/",
+    "route": "https://www.indexventures.com/contact-us/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Nina Achadjian",
+        "role": "Partner",
+        "url": "https://www.indexventures.com/team/nina-achadjian/"
+      }
+    ],
+    "check": null,
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "morevc",
+    "name": "MoreVC",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "IL"
+    ],
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sectors": [
+      "ai",
+      "hardware"
+    ],
+    "focus": "Invests in early Israeli technology companies working on language models, computer vision, advanced sensors and other emerging technologies.",
+    "focusZh": "投资以色列早期科技企业，方向涵盖语言模型、计算机视觉、先进传感器等新兴技术。",
+    "constraint": "The team will also evaluate Israeli founders based abroad and usually takes a board seat.",
+    "constraintZh": "团队也会评估在海外创业的以色列创始人，通常会要求董事会席位。",
+    "source": "https://morevc.com/about/",
+    "route": "https://morevc.com/contact/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Jack Levy",
+        "role": "Partner",
+        "url": "https://morevc.com/team/"
+      },
+      {
+        "name": "Glen Schwaber",
+        "role": "Partner",
+        "url": "https://morevc.com/team/"
+      },
+      {
+        "name": "Meir Ukeles",
+        "role": "Partner",
+        "url": "https://morevc.com/team/"
+      }
+    ],
+    "check": {
+      "currency": "USD",
+      "min": 500000,
+      "max": 3500000,
+      "url": "https://morevc.com/about/",
+      "note": "Typical initial investment varies with company stage.",
+      "noteZh": "首笔投资的常见金额随公司阶段而变化。",
+      "indicative": true
+    },
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "gilde-healthcare",
+    "name": "Gilde Healthcare Venture & Growth",
+    "type": "vc",
+    "markets": [
+      "europe",
+      "north-america"
+    ],
+    "countries": [],
+    "stages": [
+      "growth"
+    ],
+    "partialStage": true,
+    "sectors": [
+      "health"
+    ],
+    "focus": "Backs European and North American health technology and therapeutics companies that can improve care while reducing costs.",
+    "focusZh": "支持欧洲和北美能够提高医疗质量并降低成本的健康科技及治疗技术企业。",
+    "constraint": "Show initial revenue or clinical development progress. The fund seeks a significant minority stake.",
+    "constraintZh": "需展示初期收入或临床开发进展。该基金寻求持有较大比例的少数股权。",
+    "source": "https://gildehealthcare.com/venture-growth/",
+    "route": "https://gildehealthcare.com/contact/",
+    "access": "contact",
+    "people": [],
+    "check": {
+      "currency": "EUR",
+      "min": null,
+      "max": 50000000,
+      "url": "https://gildehealthcare.com/venture-growth/",
+      "note": "Equity investment ceiling per portfolio company across the strategy. Confirm the initial amount separately.",
+      "noteZh": "该策略对单家企业的股权投资上限，首笔金额需另行核实。"
+    },
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "sofinnova-partners",
+    "name": "Sofinnova Partners",
+    "type": "vc",
+    "markets": [],
+    "countries": [],
+    "stages": [
+      "seed",
+      "growth"
+    ],
+    "partialStage": true,
+    "sectors": [
+      "health",
+      "food"
+    ],
+    "focus": "Funds life sciences companies from seed to growth across biopharma, medical devices, digital medicine and sustainable industrial biotechnology.",
+    "focusZh": "投资从种子轮到成长期的生命科学企业，涉及生物制药、医疗器械、数字医疗和可持续工业生物技术。",
+    "constraint": "Submit a non-confidential presentation. The Crossover strategy looks for clinical validation, while early-stage projects have separate strategies.",
+    "constraintZh": "提交不含保密信息的演示文稿。Crossover 策略要求临床验证，早期项目另有对应策略。",
+    "source": "https://sofinnovapartners.com/",
+    "route": "https://sofinnovapartners.com/submit",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Michael Krel",
+        "role": "Partner, Industrial Biotech Strategy",
+        "url": "https://sofinnovapartners.com/team/michael-krel"
+      }
+    ],
+    "check": null,
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "z47",
+    "name": "Z47",
+    "type": "vc",
+    "markets": [],
+    "countries": [
+      "IN"
+    ],
+    "stages": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "partialStage": true,
+    "sectors": [
+      "ai",
+      "fintech",
+      "consumer",
+      "software",
+      "commerce",
+      "deeptech"
+    ],
+    "focus": "Partners with Indian founders building financial services, consumer brands, enterprise software, AI, business commerce and frontier technology companies.",
+    "focusZh": "支持印度创业者，重点关注金融服务、消费品牌、企业软件、人工智能、企业间电商和前沿科技。",
+    "constraint": "The usual entry window runs from seed to Series B. Prepare links to a business plan and LinkedIn profile for the form.",
+    "constraintZh": "通常在种子轮至 B 轮首次投资。填写表单前请准备商业计划书与领英个人资料链接。",
+    "source": "https://www.z47.com/about",
+    "route": "https://www.z47.com/contact",
+    "access": "apply",
+    "people": [
+      {
+        "name": "Avnish Bajaj",
+        "role": "Founder and Investor",
+        "url": "https://www.z47.com/team/avnish-bajaj"
+      }
+    ],
+    "check": null,
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "eight-roads-europe-israel",
+    "name": "Eight Roads Ventures Europe & Israel",
+    "type": "vc",
+    "markets": [
+      "europe"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "stages": [
+      "growth"
+    ],
+    "sectors": [],
+    "focus": "Supports European and Israeli technology companies scaling their operations and preparing to expand internationally.",
+    "focusZh": "支持正在扩大业务规模并准备拓展国际市场的欧洲和以色列科技企业。",
+    "constraint": "Show evidence of repeatable growth and explain the next international market. The regional team gives no specific round requirement.",
+    "constraintZh": "展示可持续复制的增长模式，并说明下一个海外目标市场。该地区团队未明确指定融资轮次。",
+    "source": "https://www.eightroads.com/en/teams/europe-israel",
+    "route": "https://eightroads.com/en/contact",
+    "access": "contact",
+    "people": [],
+    "check": null,
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "lanchi-ventures",
+    "name": "Lanchi Ventures",
+    "type": "vc",
+    "markets": [],
+    "countries": [],
+    "stages": [],
+    "sectors": [
+      "ai",
+      "deeptech",
+      "consumer",
+      "health"
+    ],
+    "focus": "Backs early technology teams in artificial intelligence, robotics, consumer products, biotechnology and healthcare over long investment horizons.",
+    "focusZh": "长期支持人工智能、机器人、消费产品、生物技术和医疗健康方向的早期科技团队。",
+    "constraint": "Confirm geographic eligibility and round directly. The firm lists offices and a general enquiry channel without precise market criteria.",
+    "constraintZh": "请直接核实适用地区和轮次。官网列出办公地点和通用咨询渠道，未具体说明投资市场限制。",
+    "source": "https://lanchiventures.com/about/",
+    "route": "https://lanchiventures.com/connect/",
+    "access": "contact",
+    "people": [
+      {
+        "name": "Jui Tan",
+        "role": "Managing Partner",
+        "url": "https://lanchiventures.com/team/"
+      }
+    ],
+    "check": null,
+    "checked": "2026-12-25"
+  }
+]

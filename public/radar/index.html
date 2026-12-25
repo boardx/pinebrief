@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbfcf9"><title>Pinebrief · Federal grant radar</title>
+<meta name="description" content="Discover open US federal grants. Track deadlines, screen applicant types and send matching opportunities to your calendar or RSS reader with Pinebrief.">
+<link rel="canonical" href="https://pinebrief.boardx.us/radar/">
+<link rel="icon" href="/pine.svg"><link rel="stylesheet" href="/styles.css"><script type="module" src="/app.js"></script>
+</head><body>
+<header><div class="wrap top">
+<a class="logo" href="/"><img width="32" height="38" src="/pine.svg" alt="">Pinebrief</a>
+<nav><button data-tab="discover" class="active"><i data-icon="compass"></i>Discover</button><button data-tab="monitors"><i data-icon="radar"></i>Monitors<span id="notify"></span></button><button data-tab="saved"><i data-icon="bookmark"></i>Saved<span id="savedCount"></span></button></nav>
+<div class="tools"><button data-act="plans">Plans</button><span></span><button data-act="workspace" aria-label="Workspace settings" title="Workspace settings"><i data-icon="user"></i><i data-icon="down"></i></button></div>
+</div></header>
+<main class="wrap">
+<section class="hero"><div id="status" class="overline">Connecting to Grants.gov</div>
+<h1>Federal grant radar</h1>
+<p id="intro">Find funding opportunities and track the ones that fit.</p>
+<button class="primary" data-act="new"><i data-icon="plus"></i>Create monitor</button>
+</section>
+<aside class="guide" aria-label="Featured grant comparison">
+<a id="guideLink" href="/compare/great-lakes"><i data-icon="tree"></i><span>Compare Great Lakes grants</span> →</a>
+<button data-act="shareGuide" title="Copy public comparison link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 14.5l5-5M10 7l2-2a5 5 0 1 1 7 7l-2 2m-3 3-2 2a5 5 0 1 1-7-7l2-2"/></svg>Copy link</button>
+</aside>
+<section id="monitors" hidden></section>
+<div id="notice"></div>
+<section id="collection">
+<div class="bar">
+<h2 id="headline">Open grants</h2><span id="total" class="count"></span>
+<div class="actions">
+<label class="search"><i data-icon="search"></i><input aria-label="Search grants" id="search" type="search" placeholder="Search grants or agencies…"><kbd>/</kbd></label>
+<button class="control" data-act="filter"><i data-icon="tune"></i>Filters<span id="filterCount"></span></button>
+<label class="control order"><i data-icon="sort"></i><select aria-label="Sort grants" id="sort"><option value="recent">Newest first</option><option value="deadline">Closing soon</option><option value="funding">Highest award</option></select><i data-icon="down"></i></label>
+</div></div>
+<div id="tags"></div>
+<p id="matchMethod" aria-live="polite"></p>
+<div class="table">
+<div class="row tablehead"><span>Opportunity</span><span>Max award</span><span>Deadline</span><span></span></div>
+<div id="list" aria-live="polite"><p class="loading">Loading grant notices…</p></div>
+</div><div id="pager"></div>
+</section>
+<noscript>Enable JavaScript to use the interactive radar or browse the <a href="/sitemap.xml">opportunity directory</a>.</noscript>
+<footer>
+<div class="topics"><a href="/">Find investors ↗</a><a href="/funding/health">Health</a><a href="/funding/natural-resources">Natural resources</a><a href="/funding/research">Research</a><a href="https://pinebrief-news.boardx.us/" rel="me">Follow Pinebrief ↗</a></div>
+<div><span>Source · <a target="_blank" rel="noopener noreferrer" href="https://www.grants.gov/">Grants.gov ↗</a></span><button data-act="about">How it works &amp; privacy</button></div>
+<p>This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services.</p>
+</footer>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" aria-live="polite"></div>
+</body></html>

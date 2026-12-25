@@ -1,0 +1,20 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "pinebrief-bulletin",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "minify": true,
+  "durable_objects": {"bindings":[{"name":"PUBLISHER","class_name":"Publisher"}]},
+  "migrations":[{"tag":"v1","new_sqlite_classes":["Publisher"]}],
+  "kv_namespaces":[{"binding":"SOCIAL_CACHE","id":"00000000000000000000000000000000"}],
+  "queues":{
+    "producers":[{"queue":"pinebrief-federation","binding":"DELIVERY"}],
+    "consumers":[{"queue":"pinebrief-federation","max_batch_size":5,"max_batch_timeout":3,"max_retries":3,"max_concurrency":2,"retry_delay":60}]
+  },
+  "ratelimits":[{"name":"INBOX_LIMIT","namespace_id":"26122501","simple":{"limit":30,"period":60}}],
+  "triggers":{"crons":["37 14 * * *"]},
+  "observability":{"enabled":true,"logs":{"enabled":true,"invocation_logs":false}}
+}

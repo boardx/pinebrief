@@ -1,0 +1,13 @@
+# Official registry evidence
+
+One JSON array per source region in this directory. Use one entity per record, deduplicated. Required fields (all strings, no nulls):
+```
+{"id":"sec-12345","name":"Actual manager legal name","country":"US","kind":"vc","authority":"SEC IAPD","ref":"12345","source":"https://...","asOf":"2026-12-01","basis":"Active adviser reporting at least one venture capital fund","site":""}
+```
+id ASCII lowercase slug with regional prefix. country = uppercase ISO-2 office jurisdiction (not target market) or empty if unavailable. kind = vc, pe, private, angel, network, corporate, impact, accelerator, debt, family. Use evidence for type, not a name keyword. Only actual investors/fund managers/institutions, no shell funds, inactive entities, service providers, LPs or individual employees. Focus on startup / growth / private capital. authority = short source label. ref = unique regulator ID as string or unique source lookup key. source = primary HTTPS official detail page when available, otherwise official dated dataset or search page where user can search via ref or name. asOf = YYYY-MM-DD effective or observed date <= today UTC, original source date preferred. basis = short factual description in English of why this entity qualifies (can repeat across a source). site = official website of company, absolute https string from source or empty. No personal contact data, addresses or secrets. Document source, access, usage license/conditions, as-of evidence, criteria and limitations, refresh command in research/registry/{slug}.md. Put script in scripts/registry-{slug}.py or .mjs, raw files only under .local/registry/{slug}. No extra keys.
+
+## Published data
+
+Run `npm run registry` after a source refresh. Inputs live in the JSON files in this folder. VC List also preserves the three original arrays of region, stage and sector tags under its source licence. The builder adds one tier per record and publishes source totals, a link to usage notices and attribution with the records. No approach route or personal contact data is inferred. A registration or reported investment strategy cannot establish that capital is available today. The separate curated profile directory may overlap with these listings. Never add their counts together.
+
+The build warns of a major coverage drop by stopping when filings plus registered classifications fall below 10,000. Investigate and adjust the regression threshold if the source genuinely shrinks. Withdraw invalid records even when that requires lowering the published count. Rebuild the CSV and compressed payload, run the tests and compare the live data with the release snapshot.
